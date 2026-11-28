@@ -52,7 +52,7 @@
 ## Revisión crítica del equipo
 > Esta sección la completan ustedes. Lo que encuentren incorrecto, incompleto o inadecuado se registra también en `review/registro-ia.md`.
 
-| Verificar | ☐/☑ | Observación |
+| Verificar | Aprobado | Observación |
 |---|---|---|
 | El problema no contiene datos inventados (solo lo que dice el enunciado) | [x] | |
 | Ninguna capacidad excede las condiciones iniciales del taller | [x] | |

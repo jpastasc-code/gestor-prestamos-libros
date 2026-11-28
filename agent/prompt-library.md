@@ -10,7 +10,7 @@ Prompts del libro (Iroko, 2026) usados en el taller. Se copian tal cual y se rel
 | 2.2 | Improve a problem statement | 1 | Usado |
 | 2.3 | Translate business need into software direction | 1 | Usado |
 | 2.4 | Create an Engineering Intent Document | 1 | Usado |
-| 3.1 | Draft requirements from intent | 2 | Pendiente |
+| 3.1 | Draft requirements from intent | 2 | Usado |
 | 3.2 | Turn a spec into tasks | 5 | Pendiente |
 | 3.3 | Implement one controlled task | 7 | Pendiente |
 | 3.4 | Stage gate review | 8 | Pendiente |
@@ -68,3 +68,12 @@ Known constraints: [paste constraints]
 Return a concise document with: problem statement, users, goals, core capabilities, out of scope,
 constraints, risks, and success criteria.
 ```
+
+## Prompt 3.1 — Draft requirements from intent
+```
+Use this Engineering Intent Document to draft clear software requirements.
+Intent: [paste intent document]
+Return functional requirements, non-functional requirements, business rules, permissions,
+constraints, and acceptance criteria. Do not choose implementation tools yet.
+```
+Instrucciones adicionales del taller: ver `review/act-2-requisitos.md`, sección 2.

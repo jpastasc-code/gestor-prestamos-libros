@@ -23,16 +23,16 @@ Aplicación de consola en **Java** para administrar el catálogo de una bibliote
 ## Avance
 | Act. | Fase | Estado |
 |---|---|---|
-| 0 | Espacio de trabajo | ✅ |
-| 1 | Intención | 🔍 En revisión |
-| 2 | Requisitos | ⏳ |
-| 3 | Producto | ⏳ |
-| 4 | Diseño técnico | ⏳ |
-| 5 | Tareas | ⏳ |
-| 6 | Pruebas | ⏳ |
-| 7 | Implementación | ⏳ |
-| 8 | Revisión | ⏳ |
-| 9 | Evolución | ⏳ |
+| 0 | Espacio de trabajo | Completada |
+| 1 | Intención | Completada |
+| 2 | Requisitos | Completada |
+| 3 | Producto | Pendiente |
+| 4 | Diseño técnico | Pendiente |
+| 5 | Tareas | Pendiente |
+| 6 | Pruebas | Pendiente |
+| 7 | Implementación | Pendiente |
+| 8 | Revisión | Pendiente |
+| 9 | Evolución | Pendiente |
 
 ## Ejecución
 Ver `ops/guia-ejecucion.md` (se completa en la Actividad 8).
