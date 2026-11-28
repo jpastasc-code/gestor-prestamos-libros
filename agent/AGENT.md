@@ -9,7 +9,7 @@ Aplicación de consola en **Java** para una biblioteca universitaria pequeña. U
 **Fuera de alcance:** autenticación, interfaz gráfica, integraciones externas, despliegue en servidor.
 
 ## Fase actual
-`Actividad 2 — Especificación de requisitos` (siguiente: Actividad 3 — Especificación del producto)
+`Actividad 3 — Especificación del producto` (siguiente: Actividad 4 — Diseño técnico)
 (Actualizar en cada fase: 1 Intención · 2 Requisitos · 3 Producto · 4 Diseño · 5 Tareas · 6 Pruebas · 7 Implementación · 8 Revisión · 9 Evolución)
 
 ## Carpetas

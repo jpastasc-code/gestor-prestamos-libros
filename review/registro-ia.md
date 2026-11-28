@@ -9,6 +9,8 @@ Sirve para la entrega final: propuestas **incorrectas, incompletas o inadecuadas
 | IA-003 | 1 | 2.1–2.4 | Sin hallazgos en la revisión del equipo | No aplica |
 | IA-004 | 2 | 3.1 | La IA supuso que la fecha prevista debía ser **estrictamente posterior** a la del préstamo (RN-004), lo que impedía los préstamos por el día, que sí existen en bibliotecas universitarias | RN-004 cambia a "igual o posterior"; ajuste en HU-007-CA1 y CA5 y nuevo HU-007-CA8 (requisitos v1.1) |
 | IA-005 | 2 | 3.1 | Sin hallazgos adicionales en la revisión del equipo | No aplica |
+| IA-006 | 2 (detectado en 3) | 3.1 | Los requisitos generados por la IA no definían qué pasa si falla el guardado ni el orden de los listados. Se detectó al redactar los casos de uso | El equipo decidió (DEC-011, DEC-012): RNF-007 y orden en HU-005-CA1 y HU-009-CA1 (requisitos v1.3) |
+| IA-007 | 3 | Product specification | Sin hallazgos adicionales en la revisión del equipo (supuestos S1–S5 aprobados) | No aplica |
 
 > Registren aquí solo problemas **reales** que ustedes detecten. No inventen errores.
 
