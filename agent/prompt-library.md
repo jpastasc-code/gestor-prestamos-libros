@@ -11,6 +11,7 @@ Prompts del libro (Iroko, 2026) usados en el taller. Se copian tal cual y se rel
 | 2.3 | Translate business need into software direction | 1 | Usado |
 | 2.4 | Create an Engineering Intent Document | 1 | Usado |
 | 3.1 | Draft requirements from intent | 2 | Usado |
+| — | Product specification (redactado por el equipo; la sec. 3.3 no trae prompt) | 3 | Usado |
 | 3.2 | Turn a spec into tasks | 5 | Pendiente |
 | 3.3 | Implement one controlled task | 7 | Pendiente |
 | 3.4 | Stage gate review | 8 | Pendiente |
@@ -77,3 +78,6 @@ Return functional requirements, non-functional requirements, business rules, per
 constraints, and acceptance criteria. Do not choose implementation tools yet.
 ```
 Instrucciones adicionales del taller: ver `review/act-2-requisitos.md`, sección 2.
+
+## Prompt de la Actividad 3 — Product specification (propio)
+Ver texto completo en `review/act-3-producto.md`, sección 1.

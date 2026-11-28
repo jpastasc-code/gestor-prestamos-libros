@@ -1,7 +1,7 @@
 # Especificación de requisitos
 
 > Actividad 2 · Prompt 3.1 (Iroko, 2026, cap. 3, sec. 3.2). Entrada: `docs/intent.md` v1.1. Proceso y revisión: `review/act-2-requisitos.md`.
-> **Versión:** 1.2 · **Estado:** [x] Aprobado por el equipo
+> **Versión:** 1.3 · **Estado:** [x] Aprobado por el equipo (v1.2 y v1.3: 28/11/2026)
 
 **Definiciones** (de `intent.md`): *Ejemplar* = copia física de un libro; es lo que se presta. *Préstamo activo* = préstamo cuyo ejemplar no ha sido devuelto. *Préstamo vencido* = préstamo activo cuya fecha prevista de devolución es anterior a la fecha actual. *Modalidad* = indica si un ejemplar es *Prestable* o de *Solo consulta* (en sala); es independiente de su estado.
 
@@ -60,7 +60,7 @@ Como bibliotecario, quiero cambiar un ejemplar entre *Prestable* y *Solo consult
 Como bibliotecario, quiero ver todos los libros con sus ejemplares y el estado de cada uno, para saber qué está disponible.
 | CA | Criterio de aceptación |
 |---|---|
-| HU-005-CA1 | Cuando listo el catálogo, entonces veo de cada libro: identificador, título, autor, cantidad de ejemplares disponibles **para préstamo** (*Disponible* y *Prestable*) y, de cada ejemplar, su código, estado y modalidad |
+| HU-005-CA1 | Cuando listo el catálogo, entonces veo de cada libro: identificador, título, autor, cantidad de ejemplares disponibles **para préstamo** (*Disponible* y *Prestable*) y, de cada ejemplar, su código, estado y modalidad. Los libros se ordenan alfabéticamente por título y sus ejemplares por código |
 | HU-005-CA2 | Dado un catálogo sin libros, cuando lo listo, entonces se muestra un mensaje indicando que está vacío |
 
 **HU-006 · Buscar libros**
@@ -99,7 +99,7 @@ Como bibliotecario, quiero registrar la devolución de un ejemplar, para que vue
 Como bibliotecario, quiero ver los préstamos activos, para saber qué ejemplares están fuera y quién los tiene.
 | CA | Criterio de aceptación |
 |---|---|
-| HU-009-CA1 | Cuando consulto, entonces veo de cada préstamo activo: código del ejemplar, título del libro, código y nombre del estudiante, fecha de préstamo y fecha prevista de devolución |
+| HU-009-CA1 | Cuando consulto, entonces veo de cada préstamo activo: código del ejemplar, título del libro, código y nombre del estudiante, fecha de préstamo y fecha prevista de devolución, ordenados por fecha prevista de la más antigua a la más reciente |
 | HU-009-CA2 | Dado que no hay préstamos activos, cuando consulto, entonces se muestra un mensaje indicándolo |
 
 **HU-010 · Consultar préstamos vencidos**
@@ -143,6 +143,7 @@ Como bibliotecario, quiero ver los préstamos vencidos, para contactar a los est
 | RNF-004 | Robustez | Ninguna entrada inválida del usuario provoca un cierre inesperado de la aplicación | Ingresar letras, vacíos y opciones inexistentes en cada menú |
 | RNF-005 | Usabilidad | La aplicación funciona con un menú de opciones numeradas, y cada operación termina con un mensaje de confirmación o de error en español | Recorrer cada opción del menú |
 | RNF-006 | Usabilidad | Las fechas se ingresan y se muestran en formato DD/MM/AAAA | Ingresar fechas válidas e inválidas |
+| RNF-007 | Confiabilidad | Si falla el guardado en el archivo, la operación se cancela, los datos quedan como estaban antes de la operación y se muestra un mensaje de error | Simular un archivo sin permiso de escritura y repetir una operación |
 
 ## 5. Restricciones
 | ID | Restricción | Origen |
@@ -165,7 +166,7 @@ Como bibliotecario, quiero ver los préstamos vencidos, para contactar a los est
 | CAP-4 Préstamo | HU-007, RN-001 a RN-004, RN-012 |
 | CAP-5 Devolución | HU-008 |
 | CAP-6 Activos y vencidos | HU-009, HU-010, RN-005 |
-| CAP-7 Persistencia | RNF-001 a RNF-003 |
+| CAP-7 Persistencia | RNF-001 a RNF-003, RNF-007 |
 
 | Criterio de éxito | Verificado por |
 |---|---|
@@ -181,3 +182,4 @@ Como bibliotecario, quiero ver los préstamos vencidos, para contactar a los est
 | 1.0 | 28/11/2026 | Versión inicial (Prompt 3.1) |
 | 1.1 | 28/11/2026 | RN-004: la fecha prevista puede ser igual a la del préstamo (préstamos por el día). Ajuste en HU-007-CA1 y CA5; nuevo HU-007-CA8 (IA-004) |
 | 1.2 | 28/11/2026 | Nueva modalidad de ejemplar *Prestable* / *Solo consulta*: HU-003-CA1 y CA5, HU-005-CA1, HU-007-CA9, nueva HU-011, RN-002, RN-011 y nueva RN-012 (DEC-010) |
+| 1.3 | 28/11/2026 | Vacíos detectados en la Act. 3: nuevo RNF-007 (fallo de guardado, DEC-011); orden de listados en HU-005-CA1 y HU-009-CA1 (DEC-012) (IA-006) |
