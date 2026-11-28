@@ -2,6 +2,9 @@
 *.pdf
 referencias/
 
+# Datos de ejecución de la aplicación
+datos/
+
 # Java / compilación
 *.class
 target/

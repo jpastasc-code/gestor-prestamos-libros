@@ -12,6 +12,7 @@ Prompts del libro (Iroko, 2026) usados en el taller. Se copian tal cual y se rel
 | 2.4 | Create an Engineering Intent Document | 1 | Usado |
 | 3.1 | Draft requirements from intent | 2 | Usado |
 | — | Product specification (redactado por el equipo; la sec. 3.3 no trae prompt) | 3 | Usado |
+| — | Technical design (redactado por el equipo; la sec. 3.4 no trae prompt) | 4 | Usado |
 | 3.2 | Turn a spec into tasks | 5 | Pendiente |
 | 3.3 | Implement one controlled task | 7 | Pendiente |
 | 3.4 | Stage gate review | 8 | Pendiente |
@@ -81,3 +82,6 @@ Instrucciones adicionales del taller: ver `review/act-2-requisitos.md`, sección
 
 ## Prompt de la Actividad 3 — Product specification (propio)
 Ver texto completo en `review/act-3-producto.md`, sección 1.
+
+## Prompt de la Actividad 4 — Technical design (propio)
+Ver texto completo en `review/act-4-diseno.md`, sección 2.

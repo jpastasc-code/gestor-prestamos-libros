@@ -11,6 +11,8 @@ Sirve para la entrega final: propuestas **incorrectas, incompletas o inadecuadas
 | IA-005 | 2 | 3.1 | Sin hallazgos adicionales en la revisión del equipo | No aplica |
 | IA-006 | 2 (detectado en 3) | 3.1 | Los requisitos generados por la IA no definían qué pasa si falla el guardado ni el orden de los listados. Se detectó al redactar los casos de uso | El equipo decidió (DEC-011, DEC-012): RNF-007 y orden en HU-005-CA1 y HU-009-CA1 (requisitos v1.3) |
 | IA-007 | 3 | Product specification | Sin hallazgos adicionales en la revisión del equipo (supuestos S1–S5 aprobados) | No aplica |
+| IA-008 | 3 | Product specification | Al cerrar la Act. 3, la IA no copió las decisiones DEC-011 y DEC-012 a `docs/decisions.md`, aunque los demás documentos ya las citaban | Se agregaron en la Act. 4. Lección: verificar que cada DEC citada exista en `decisions.md` |
+| IA-009 | 4 | Technical design | Sin hallazgos adicionales en la revisión del equipo (decisiones D1–D7 aprobadas) | No aplica |
 
 > Registren aquí solo problemas **reales** que ustedes detecten. No inventen errores.
 
