@@ -6,3 +6,4 @@
 | 26/11/2026 | 1 | Engineering Intent Document | Juan Andrés Pastas | [x] Aprobado | |
 | 28/11/2026 | 2 | Requisitos v1.2 + Engineering Intent v1.2 | Juan Andrés Pastas | [x] Aprobado | S2 rechazado (IA-004); regla de solo consulta agregada (DEC-010) |
 | 28/11/2026 | 3 | Especificación del producto v1.0 + Requisitos v1.3 | Juan Andrés Pastas | [x] Aprobado | Vacíos V1 y V2 resueltos (RNF-007, DEC-011, DEC-012) |
+| 28/11/2026 | 4 | Especificación técnica v1.0 | Juan Andrés Pastas | [x] Aprobado | DEC-001 resuelta; DEC-013 a DEC-017; pendiente instalar JDK 17 y Maven antes de la Act. 7 |

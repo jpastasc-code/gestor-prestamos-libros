@@ -8,8 +8,10 @@ Aplicación de consola en **Java** para una biblioteca universitaria pequeña. U
 
 **Fuera de alcance:** autenticación, interfaz gráfica, integraciones externas, despliegue en servidor.
 
+**Stack:** Java 17 · Maven (código en `src/`, pruebas en `tests/java/`) · JUnit 5 · Gson. No agregar otras dependencias (DEC-013).
+
 ## Fase actual
-`Actividad 3 — Especificación del producto` (siguiente: Actividad 4 — Diseño técnico)
+`Actividad 4 — Diseño técnico` (siguiente: Actividad 5 — Planificación de tareas)
 (Actualizar en cada fase: 1 Intención · 2 Requisitos · 3 Producto · 4 Diseño · 5 Tareas · 6 Pruebas · 7 Implementación · 8 Revisión · 9 Evolución)
 
 ## Carpetas
