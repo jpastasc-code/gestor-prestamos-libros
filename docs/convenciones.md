@@ -7,6 +7,7 @@
 | RNF | Requisito no funcional | RNF-NNN | RNF-001 | docs/requirements.md |
 | RN | Regla de negocio | RN-NNN | RN-001 | docs/requirements.md |
 | RES | Restricción | RES-NNN | RES-001 | docs/requirements.md |
+| PER | Permiso | PER-NNN | PER-001 | docs/requirements.md |
 | CU | Caso de uso | CU-NNN | CU-001 | docs/product-spec.md |
 | DEC | Decisión de diseño | DEC-NNN | DEC-001 | docs/decisions.md |
 | TASK | Tarea de implementación | TASK-NNN | TASK-001 | tasks/TASK-001.md |

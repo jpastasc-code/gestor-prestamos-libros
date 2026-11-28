@@ -1,7 +1,7 @@
 # Engineering Intent Document
 
 > Actividad 1 · Prompts 2.1–2.4 (Iroko, 2026, cap. 2). Proceso y revisión: `review/act-1-intencion.md`.
-> **Versión:** 1.0 · **Estado:** [x] Aprobado por el equipo
+> **Versión:** 1.2 · **Estado:** [x] Aprobado por el equipo (v1.0: 26/11/2026; v1.2: 28/11/2026)
 
 ## 1. Nombre del proyecto
 **Gestor de préstamos de libros**
@@ -27,16 +27,17 @@ El sistema debe **mantener el estado de cada ejemplar y de cada préstamo** y mo
 ## 5. Capacidades principales (primera versión)
 | ID | Capacidad |
 |---|---|
-| CAP-1 | Registrar y consultar libros (identificador, título, autor) |
-| CAP-2 | Registrar los ejemplares de un libro, cada uno con su código |
-| CAP-3 | Consultar el estado de los ejemplares (disponible / prestado) |
-| CAP-4 | Registrar el préstamo de un ejemplar disponible a un estudiante (código y nombre), con la fecha prevista de devolución que ingresa el bibliotecario |
+| CAP-1 | Registrar libros (identificador, título, autor), editar su título y autor, listar el catálogo y buscar por título o autor |
+| CAP-2 | Registrar los ejemplares de un libro, cada uno con su código y su modalidad (prestable o solo consulta en sala), cambiar la modalidad y dar de baja ejemplares que no estén prestados |
+| CAP-3 | Consultar el estado de los ejemplares (disponible / prestado / dado de baja) |
+| CAP-4 | Registrar el préstamo de un ejemplar disponible y prestable a un estudiante (código y nombre), con la fecha prevista de devolución que ingresa el bibliotecario |
 | CAP-5 | Registrar la devolución de un ejemplar prestado |
 | CAP-6 | Consultar los préstamos activos y los vencidos |
 | CAP-7 | Conservar los datos entre ejecuciones (archivo local) |
 
 **Definiciones**
 - **Ejemplar:** copia física de un libro; es lo que se presta.
+- **Modalidad:** un ejemplar es *prestable* o de *solo consulta* en sala (no sale de la biblioteca).
 - **Préstamo activo:** préstamo registrado cuyo ejemplar aún no ha sido devuelto.
 - **Préstamo vencido:** préstamo activo cuya fecha prevista de devolución es **anterior** a la fecha actual.
 
@@ -76,6 +77,15 @@ El sistema debe **mantener el estado de cada ejemplar y de cada préstamo** y mo
 | CE-4 | Tras registrar una devolución, el ejemplar aparece como disponible |
 | CE-5 | Los datos registrados siguen disponibles al cerrar y volver a abrir la aplicación |
 
-## 10. Preguntas abiertas (para la Actividad 2)
-- ¿Se pueden **modificar o eliminar** libros y ejemplares? ¿Qué pasa si un ejemplar está prestado?
-- ¿Los identificadores los ingresa el bibliotecario o los asigna el sistema?
+## 10. Preguntas resueltas (Actividad 2)
+| Pregunta | Respuesta | Decisión |
+|---|---|---|
+| ¿Se pueden modificar o eliminar libros y ejemplares? | Se edita título y autor del libro; se da de baja un ejemplar que no esté prestado | DEC-006 |
+| ¿Quién asigna los identificadores? | El bibliotecario; el sistema valida que no se repitan | DEC-007 |
+
+## 11. Historial de versiones
+| Versión | Fecha | Cambio |
+|---|---|---|
+| 1.0 | 26/11/2026 | Versión inicial (Actividad 1) |
+| 1.1 | 28/11/2026 | CAP-1 incluye edición y búsqueda; CAP-2 incluye baja de ejemplares; CAP-3 incluye estado "dado de baja"; preguntas abiertas resueltas |
+| 1.2 | 28/11/2026 | CAP-2 y CAP-4: modalidad prestable / solo consulta por ejemplar (DEC-010) |
