@@ -8,3 +8,4 @@
 | 2026-11-28 | Juan Andrés Pastas | Requisitos v1.1 (RN-004: préstamo por el día) y v1.2 (modalidad Prestable / Solo consulta, HU-011, RN-012); intent v1.2; DEC-010 | docs/requirements.md, docs/intent.md, docs/decisions.md, docs/traceability.md |
 | 2026-11-28 | Juan Andrés Pastas | Especificación del producto v1.0 (9 CU); requisitos v1.3 (RNF-007, orden de listados); DEC-011 y DEC-012 | docs/product-spec.md, docs/requirements.md, docs/decisions.md, docs/traceability.md |
 | 2026-11-28 | Juan Andrés Pastas | Especificación técnica v1.0; DEC-001 resuelta; DEC-011 a DEC-017; columna Componente de la trazabilidad; `datos/` en .gitignore | docs/technical-spec.md, docs/decisions.md, docs/traceability.md, .gitignore, agent/AGENT.md |
+| 2026-11-30 | Juan Andrés Pastas | Plan de tareas v1.1: revisión del equipo (H1 a H5) sobre el plan v1.0 del compañero | tasks/task-index.md, tasks/TASK-001.md, tasks/TASK-008.md, review/act-5-tareas.md, review/registro-ia.md |
