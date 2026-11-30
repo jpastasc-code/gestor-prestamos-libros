@@ -14,6 +14,7 @@ Prompts del libro (Iroko, 2026) usados en el taller. Se copian tal cual y se rel
 | — | Product specification (redactado por el equipo; la sec. 3.3 no trae prompt) | 3 | Usado |
 | — | Technical design (redactado por el equipo; la sec. 3.4 no trae prompt) | 4 | Usado |
 | 3.2 | Turn a spec into tasks | 5 | Usado |
+| — | Test planning (redactado por el equipo; la sec. 3.6 no trae prompt) | 6 | Usado |
 | 3.3 | Implement one controlled task | 7 | Pendiente |
 | 3.4 | Stage gate review | 8 | Pendiente |
 
@@ -105,3 +106,6 @@ Ver texto completo en `review/act-3-producto.md`, sección 1.
 
 ## Prompt de la Actividad 4 — Technical design (propio)
 Ver texto completo en `review/act-4-diseno.md`, sección 2.
+
+## Prompt de la Actividad 6 — Test planning (propio)
+Ver texto completo en `review/act-6-pruebas.md`, sección 2.

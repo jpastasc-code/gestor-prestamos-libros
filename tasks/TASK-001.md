@@ -9,7 +9,7 @@
 | Casos de uso | — |
 | Depende de | Ninguna |
 | Resultado esperado | `mvnw.cmd test` compila y ejecuta las pruebas; `mvnw.cmd package` genera un JAR ejecutable que **incluye sus dependencias** (Gson), con `App` como clase principal. |
-| Pruebas | Se asignan en la Actividad 6 (`tests/`) |
+| Pruebas | Ninguna propia: se comprueba al compilar y ejecutar `mvnw.cmd test` (criterios de aceptación de esta tarea) |
 | Estado | Pendiente |
 
 ## Archivos que puede crear o modificar

@@ -9,7 +9,7 @@
 | Casos de uso | CU-009 |
 | Depende de | TASK-002, TASK-003 |
 | Resultado esperado | Un repositorio que escribe el JSON en UTF-8 con fechas ISO, de forma atómica (`.tmp` + `Files.move` con `ATOMIC_MOVE`), y que al cargar verifica la invariante de DEC-016. |
-| Pruebas | Se asignan en la Actividad 6 (`tests/`) |
+| Pruebas | TEST-059 a TEST-065, TEST-073 (`tests/test-plan.md`, sec. 8) |
 | Estado | Pendiente |
 
 ## Archivos que puede crear o modificar

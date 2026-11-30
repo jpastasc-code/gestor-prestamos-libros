@@ -9,7 +9,7 @@
 | Casos de uso | CU-001, CU-002 |
 | Depende de | TASK-002, TASK-003, TASK-004 |
 | Resultado esperado | `registrarLibro(id, titulo, autor)` y `editarLibro(id, nuevoTitulo, nuevoAutor)` según `technical-spec.md` sec. 5 y 6. |
-| Pruebas | Se asignan en la Actividad 6 (`tests/`) |
+| Pruebas | TEST-001 a TEST-009, TEST-067, TEST-068 (`tests/test-plan.md`, sec. 8) |
 | Estado | Pendiente |
 
 ## Archivos que puede crear o modificar

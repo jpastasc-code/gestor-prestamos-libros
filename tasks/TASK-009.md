@@ -9,7 +9,7 @@
 | Casos de uso | CU-007 |
 | Depende de | TASK-008 |
 | Resultado esperado | El préstamo activo se cierra con fecha de devolución = `reloj.hoy()` y el ejemplar vuelve a *Disponible*. |
-| Pruebas | Se asignan en la Actividad 6 (`tests/`) |
+| Pruebas | TEST-040 a TEST-043, TEST-072, TEST-077 (`tests/test-plan.md`, sec. 8) |
 | Estado | Pendiente |
 
 ## Archivos que puede crear o modificar

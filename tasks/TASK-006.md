@@ -9,7 +9,7 @@
 | Casos de uso | CU-003, CU-004 |
 | Depende de | TASK-005 |
 | Resultado esperado | Los cuatro métodos según `technical-spec.md` sec. 5, con guardado y deshacer como en TASK-005. |
-| Pruebas | Se asignan en la Actividad 6 (`tests/`) |
+| Pruebas | TEST-011 a TEST-024, TEST-069, TEST-070 (`tests/test-plan.md`, sec. 8) |
 | Estado | Pendiente |
 
 ## Archivos que puede crear o modificar

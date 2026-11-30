@@ -9,7 +9,7 @@
 | Casos de uso | Todos |
 | Depende de | TASK-001 |
 | Resultado esperado | Cuatro excepciones *unchecked* que heredan de `BibliotecaException` y guardan el mensaje para el usuario; `Reloj` con `LocalDate hoy()` y `RelojSistema` que devuelve `LocalDate.now()`. |
-| Pruebas | Se asignan en la Actividad 6 (`tests/`) |
+| Pruebas | TEST-054 (`tests/test-plan.md`, sec. 8) |
 | Estado | Pendiente |
 
 ## Archivos que puede crear o modificar

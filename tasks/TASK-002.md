@@ -9,7 +9,7 @@
 | Casos de uso | Todos |
 | Depende de | TASK-001 |
 | Resultado esperado | Clases del modelo según `technical-spec.md` sec. 4: `id` y `codigo` son `final` y sin *setter*; `Prestamo.estaActivo()` y `Prestamo.estaVencido(hoy)`; `DatosBiblioteca` con las listas `libros`, `ejemplares` y `prestamos`. |
-| Pruebas | Se asignan en la Actividad 6 (`tests/`) |
+| Pruebas | TEST-010, TEST-050 a TEST-053 (`tests/test-plan.md`, sec. 8) |
 | Estado | Pendiente |
 
 ## Archivos que puede crear o modificar
