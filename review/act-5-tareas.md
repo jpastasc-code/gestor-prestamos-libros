@@ -17,7 +17,14 @@ Order the tasks so each one only depends on earlier ones, and check that every H
 covered by at least one task. Do not write code and do not plan tests yet (that is Activity 6).
 Write the output in Spanish.
 ```
-> **Pendiente:** `agent/prompt-library.md` no tenía el texto del Prompt 3.2. El texto de arriba sigue la descripción del taller; quien tenga el libro debe pegar el texto exacto en `agent/prompt-library.md` y verificar que coincide en lo esencial.
+**Comparación con el libro.** El texto exacto del Prompt 3.2 (Iroko, 2026, sec. 3.5) es:
+```
+Use the technical specification below to create an ordered task plan.
+Technical specification: [paste spec]
+Each task must include: task ID, goal, related requirement, expected output, acceptance check,
+and do-not-change boundaries. Keep each task small enough to review.
+```
+El prompt enviado pide todos sus campos (*task ID, goal, related requirement, expected output, acceptance check* y *do-not-change boundaries*, que en las tareas aparece como "Fuera de esta tarea" y "Archivos que puede crear o modificar"). Además agrega lo que pide el taller: casos de uso, dependencias, orden y cobertura de requisitos.
 
 ## 3. Respuesta de la IA
 - 12 tareas en orden de dependencia, de TASK-001 (proyecto Maven) a TASK-012 (menú y arranque).
