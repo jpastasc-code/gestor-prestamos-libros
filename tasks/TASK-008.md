@@ -32,4 +32,4 @@ Validación del formato DD/MM/AAAA (es de `LectorEntrada`, TASK-011); límite de
 
 ## Supuestos
 
-[SUPUESTO] `PrestamoServicio` recibe el mismo `DatosBiblioteca`, el `RepositorioBiblioteca` y un `Reloj`. Para buscar el ejemplar usa `CatalogoServicio.buscarEjemplar` (ver TASK-005).
+[SUPUESTO] `PrestamoServicio` recibe en el constructor el mismo `DatosBiblioteca`, el `RepositorioBiblioteca`, un `Reloj` y el `CatalogoServicio`. Para buscar el ejemplar usa `CatalogoServicio.buscarEjemplar` (creado en TASK-006).

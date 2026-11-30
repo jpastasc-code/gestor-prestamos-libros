@@ -34,18 +34,27 @@ El prompt enviado pide todos sus campos (*task ID, goal, related requirement, ex
 ## 4. Supuestos de la IA que el equipo debe confirmar
 | # | Supuesto | Tarea | Aprobado | Observación |
 |---|---|---|---|---|
-| S1 | Los dos servicios reciben **la misma instancia** de `DatosBiblioteca`, el `RepositorioBiblioteca` y (préstamos) el `Reloj` por constructor. La especificación técnica no decía cómo comparten los datos | TASK-005, TASK-008 | [ ] | |
-| S2 | `RepositorioJson` recibe la **ruta del archivo** en el constructor, para que las pruebas usen una carpeta temporal | TASK-004 | [ ] | |
-| S3 | `listarCatalogo()` devuelve un tipo de vista simple (libro + ejemplares ordenados + disponibles para préstamo), sin agregar campos al modelo | TASK-007 | [ ] | |
-| S4 | `LectorEntrada` recibe el lector en el constructor, para probarlo sin teclado | TASK-011 | [ ] | |
+| S1 | Los dos servicios reciben **la misma instancia** de `DatosBiblioteca`, el `RepositorioBiblioteca` y (préstamos) el `Reloj` por constructor. La especificación técnica no decía cómo comparten los datos | TASK-005, TASK-008 | [x] | |
+| S2 | `RepositorioJson` recibe la **ruta del archivo** en el constructor, para que las pruebas usen una carpeta temporal | TASK-004 | [x] | |
+| S3 | `listarCatalogo()` devuelve un tipo de vista simple (libro + ejemplares ordenados + disponibles para préstamo), sin agregar campos al modelo | TASK-007 | [x] | |
+| S4 | `LectorEntrada` recibe el lector en el constructor, para probarlo sin teclado | TASK-011 | [x] | |
 
 ## 5. Revisión crítica del equipo (criterios del taller)
 | Verificar | Aprobado | Observación |
 |---|---|---|
-| Cada tarea es pequeña y se puede revisar en una sesión | [ ] | |
-| Cada tarea tiene identificador, objetivo, requisito, resultado esperado, criterio de aceptación y límites de archivos | [ ] | |
-| El orden respeta las dependencias (ninguna tarea usa algo de una tarea posterior) | [ ] | |
-| Todo HU, RN y RNF está cubierto (tabla de cobertura en `task-index.md`) | [ ] | |
-| Ninguna tarea agrega funciones fuera de los requisitos | [ ] | |
+| Cada tarea es pequeña y se puede revisar en una sesión | [x] | |
+| Cada tarea tiene identificador, objetivo, requisito, resultado esperado, criterio de aceptación y límites de archivos | [x] | |
+| El orden respeta las dependencias (ninguna tarea usa algo de una tarea posterior) | [x] | |
+| Todo HU, RN y RNF está cubierto (tabla de cobertura en `task-index.md`) | [x] | |
+| Ninguna tarea agrega funciones fuera de los requisitos | [x] | |
 
-**Estado:** [ ] Aprobado por el equipo
+## 6. Hallazgos de la revisión del equipo
+| # | Dónde | Problema | Corrección |
+|---|---|---|---|
+| H1 | TASK-001 | No incluía el Maven Wrapper; los integrantes sin Maven no podrían construir | Se agrega `mvnw`, `mvnw.cmd` y `.mvn/wrapper/` |
+| H2 | TASK-001 | El JAR ejecutable no incluiría Gson, y `java -jar` fallaría desde TASK-004 | Criterio nuevo: JAR con dependencias (p. ej. `maven-shade-plugin`) |
+| H3 | TASK-008 | Ubicaba `buscarEjemplar` en TASK-005 (está en TASK-006) y no decía que `PrestamoServicio` recibe `CatalogoServicio` | Supuesto corregido |
+| H4 | `task-index.md` | La cobertura de RNF-001 omitía TASK-006, que también guarda datos | Agregada |
+| H5 | TASK-001 | Pedía agregar al `.gitignore` entradas que ya existían | Se quita el archivo de la tarea |
+
+**Estado:** [x] Aprobado por el equipo (plan de tareas v1.1)

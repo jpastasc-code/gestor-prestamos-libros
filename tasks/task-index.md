@@ -1,13 +1,13 @@
 # Índice de tareas
 
 > Actividad 5 · Prompt 3.2 (Iroko, 2026, cap. 3, sec. 3.5). Entrada: `docs/technical-spec.md` v1.0 y `docs/requirements.md` v1.3. Proceso y revisión: `review/act-5-tareas.md`.
-> **Versión:** 1.0 · **Estado:** [ ] Aprobado por el equipo
+> **Versión:** 1.1 · **Estado:** [x] Aprobado por el equipo
 
 Orden de implementación: cada tarea solo depende de tareas anteriores. Una tarea por rama (`act-7-task-NNN`) y por sesión con la IA (Prompt 3.3).
 
 | Orden | Tarea | Requisitos | CU | Depende de | Estado |
 |---|---|---|---|---|---|
-| 1 | [TASK-001](TASK-001.md) · Proyecto Maven y punto de entrada | RES-001, RES-002 · DEC-001, DEC-013, DEC-014 | — | Ninguna | Pendiente |
+| 1 | [TASK-001](TASK-001.md) · Proyecto Maven, wrapper y punto de entrada | RES-001, RES-002 · DEC-001, DEC-013, DEC-014 | — | Ninguna | Pendiente |
 | 2 | [TASK-002](TASK-002.md) · Modelo de datos | RN-005, RN-007, RN-009, RN-012 · DEC-016 | Todos | TASK-001 | Pendiente |
 | 3 | [TASK-003](TASK-003.md) · Excepciones y reloj | RN-003, RNF-004, RNF-005 · `technical-spec.md` sec. 7 y 8 | Todos | TASK-001 | Pendiente |
 | 4 | [TASK-004](TASK-004.md) · Persistencia en JSON | RNF-001, RNF-002, RNF-003 · DEC-013, DEC-016, DEC-017 | CU-009 | TASK-002, TASK-003 | Pendiente |
@@ -58,7 +58,7 @@ TASK-002, TASK-003 y TASK-011 se pueden hacer en paralelo, igual que TASK-007 y 
 | RN-010 | TASK-006 |
 | RN-011 | TASK-005, TASK-006, TASK-008 |
 | RN-012 | TASK-002, TASK-006, TASK-008 |
-| RNF-001 | TASK-004, TASK-005, TASK-008, TASK-009, TASK-012 |
+| RNF-001 | TASK-004, TASK-005, TASK-006, TASK-008, TASK-009, TASK-012 |
 | RNF-002 | TASK-004, TASK-012 |
 | RNF-003 | TASK-004, TASK-012 |
 | RNF-004 | TASK-003, TASK-011, TASK-012 |
@@ -66,3 +66,9 @@ TASK-002, TASK-003 y TASK-011 se pueden hacer en paralelo, igual que TASK-007 y 
 | RNF-006 | TASK-011, TASK-012 |
 | RNF-007 | TASK-005, TASK-006, TASK-008, TASK-009 |
 | PER-001 | TASK-012 |
+
+## Historial de versiones
+| Versión | Fecha | Cambio |
+|---|---|---|
+| 1.0 | 29/11/2026 | Plan inicial (Prompt 3.2) |
+| 1.1 | 30/11/2026 | Revisión del equipo (H1 a H5): Maven Wrapper y JAR con dependencias en TASK-001; constructor y origen de `buscarEjemplar` en TASK-008; RNF-001 incluye TASK-006 (IA-011) |
