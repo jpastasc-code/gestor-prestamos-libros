@@ -1,0 +1,44 @@
+# Actividad 5 — Proceso con la IA (Planificación de tareas)
+
+**Referencia:** Iroko (2026), cap. 3, sec. 3.5. **IA utilizada:** Claude. **Resultado:** `tasks/task-index.md` v1.0 y `tasks/TASK-001.md` a `TASK-012.md`.
+
+## 1. Contexto entregado a la IA
+`agent/AGENT.md` (fase actual: Actividad 5), `docs/technical-spec.md` v1.0 y `docs/requirements.md` v1.3, según `agent/context-pack.md`.
+
+## 2. Prompt enviado
+Prompt 3.2 *Turn a spec into tasks*, con lo que pide el taller para cada tarea:
+```
+Turn the approved technical specification below into small, ordered implementation tasks.
+Technical spec: [docs/technical-spec.md v1.0]   Requirements: [docs/requirements.md v1.3]
+For each task return: ID (TASK-NNN), goal, related requirements (HU/RN/RNF), use cases,
+dependencies, files it may create or modify (and nothing else), expected result, verifiable
+acceptance criteria, and what is explicitly out of the task.
+Order the tasks so each one only depends on earlier ones, and check that every HU, RN and RNF is
+covered by at least one task. Do not write code and do not plan tests yet (that is Activity 6).
+Write the output in Spanish.
+```
+> **Pendiente:** `agent/prompt-library.md` no tenía el texto del Prompt 3.2. El texto de arriba sigue la descripción del taller; quien tenga el libro debe pegar el texto exacto en `agent/prompt-library.md` y verificar que coincide en lo esencial.
+
+## 3. Respuesta de la IA
+- 12 tareas en orden de dependencia, de TASK-001 (proyecto Maven) a TASK-012 (menú y arranque).
+- Cada tarea lista los archivos que puede tocar, criterios de aceptación con los CA de las HU y lo que queda fuera.
+- Tabla de cobertura en `task-index.md`: las 11 HU, las 12 RN, los 7 RNF y PER-001 tienen al menos una tarea.
+
+## 4. Supuestos de la IA que el equipo debe confirmar
+| # | Supuesto | Tarea | Aprobado | Observación |
+|---|---|---|---|---|
+| S1 | Los dos servicios reciben **la misma instancia** de `DatosBiblioteca`, el `RepositorioBiblioteca` y (préstamos) el `Reloj` por constructor. La especificación técnica no decía cómo comparten los datos | TASK-005, TASK-008 | [ ] | |
+| S2 | `RepositorioJson` recibe la **ruta del archivo** en el constructor, para que las pruebas usen una carpeta temporal | TASK-004 | [ ] | |
+| S3 | `listarCatalogo()` devuelve un tipo de vista simple (libro + ejemplares ordenados + disponibles para préstamo), sin agregar campos al modelo | TASK-007 | [ ] | |
+| S4 | `LectorEntrada` recibe el lector en el constructor, para probarlo sin teclado | TASK-011 | [ ] | |
+
+## 5. Revisión crítica del equipo (criterios del taller)
+| Verificar | Aprobado | Observación |
+|---|---|---|
+| Cada tarea es pequeña y se puede revisar en una sesión | [ ] | |
+| Cada tarea tiene identificador, objetivo, requisito, resultado esperado, criterio de aceptación y límites de archivos | [ ] | |
+| El orden respeta las dependencias (ninguna tarea usa algo de una tarea posterior) | [ ] | |
+| Todo HU, RN y RNF está cubierto (tabla de cobertura en `task-index.md`) | [ ] | |
+| Ninguna tarea agrega funciones fuera de los requisitos | [ ] | |
+
+**Estado:** [ ] Aprobado por el equipo

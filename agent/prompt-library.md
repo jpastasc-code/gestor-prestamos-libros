@@ -13,7 +13,7 @@ Prompts del libro (Iroko, 2026) usados en el taller. Se copian tal cual y se rel
 | 3.1 | Draft requirements from intent | 2 | Usado |
 | — | Product specification (redactado por el equipo; la sec. 3.3 no trae prompt) | 3 | Usado |
 | — | Technical design (redactado por el equipo; la sec. 3.4 no trae prompt) | 4 | Usado |
-| 3.2 | Turn a spec into tasks | 5 | Pendiente |
+| 3.2 | Turn a spec into tasks | 5 | Usado (texto exacto del libro pendiente de copiar; ver `review/act-5-tareas.md`) |
 | 3.3 | Implement one controlled task | 7 | Pendiente |
 | 3.4 | Stage gate review | 8 | Pendiente |
 

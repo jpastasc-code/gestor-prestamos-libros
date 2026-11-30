@@ -13,6 +13,7 @@ Sirve para la entrega final: propuestas **incorrectas, incompletas o inadecuadas
 | IA-007 | 3 | Product specification | Sin hallazgos adicionales en la revisión del equipo (supuestos S1–S5 aprobados) | No aplica |
 | IA-008 | 3 | Product specification | Al cerrar la Act. 3, la IA no copió las decisiones DEC-011 y DEC-012 a `docs/decisions.md`, aunque los demás documentos ya las citaban | Se agregaron en la Act. 4. Lección: verificar que cada DEC citada exista en `decisions.md` |
 | IA-009 | 4 | Technical design | Sin hallazgos adicionales en la revisión del equipo (decisiones D1–D7 aprobadas) | No aplica |
+| IA-010 | 4 (detectado en 5) | Technical design | La especificación técnica no definía cómo comparten los datos los dos servicios ni de dónde sale la ruta del archivo. Se detectó al partir el diseño en tareas | Supuestos S1 y S2 en `review/act-5-tareas.md`, pendientes de aprobación del equipo |
 
 > Registren aquí solo problemas **reales** que ustedes detecten. No inventen errores.
 
