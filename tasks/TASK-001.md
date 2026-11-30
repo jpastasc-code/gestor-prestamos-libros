@@ -9,7 +9,7 @@
 | Casos de uso | — |
 | Depende de | Ninguna |
 | Resultado esperado | `mvn test` compila y ejecuta las pruebas; `mvn package` genera un JAR ejecutable con `App` como clase principal. |
-| Pruebas | Se asignan en la Actividad 6 (`tests/`) |
+| Pruebas | Ninguna propia: se comprueba al compilar y ejecutar `mvn test` (criterios de aceptación de esta tarea) |
 | Estado | Pendiente |
 
 ## Archivos que puede crear o modificar

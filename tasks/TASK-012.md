@@ -9,7 +9,7 @@
 | Casos de uso | CU-001 a CU-009 |
 | Depende de | TASK-007, TASK-010, TASK-011 |
 | Resultado esperado | Una aplicación que se usa de principio a fin por consola: opciones 0 a 8, mensajes en español y errores que no la cierran. |
-| Pruebas | Se asignan en la Actividad 6 (`tests/`) |
+| Pruebas | TEST-066, TEST-074, TEST-075, TEST-078 a TEST-081 (`tests/test-plan.md`, sec. 8) |
 | Estado | Pendiente |
 
 ## Archivos que puede crear o modificar

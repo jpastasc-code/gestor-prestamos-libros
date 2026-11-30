@@ -9,7 +9,7 @@
 | Casos de uso | Todos |
 | Depende de | TASK-003 |
 | Resultado esperado | Métodos para leer texto, leer una opción dentro de un rango y leer una fecha DD/MM/AAAA estricta. |
-| Pruebas | Se asignan en la Actividad 6 (`tests/`) |
+| Pruebas | TEST-055 a TEST-058 (`tests/test-plan.md`, sec. 8) |
 | Estado | Pendiente |
 
 ## Archivos que puede crear o modificar

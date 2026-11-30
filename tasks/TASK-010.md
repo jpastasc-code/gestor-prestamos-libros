@@ -9,7 +9,7 @@
 | Casos de uso | CU-008 |
 | Depende de | TASK-009 |
 | Resultado esperado | Dos listas ordenadas por fecha prevista ascendente; la de vencidos filtra con `estaVencido(reloj.hoy())`. |
-| Pruebas | Se asignan en la Actividad 6 (`tests/`) |
+| Pruebas | TEST-044 a TEST-049 (`tests/test-plan.md`, sec. 8) |
 | Estado | Pendiente |
 
 ## Archivos que puede crear o modificar

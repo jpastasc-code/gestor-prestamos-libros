@@ -8,3 +8,4 @@
 | 28/11/2026 | 3 | Especificación del producto v1.0 + Requisitos v1.3 | Juan Andrés Pastas | [x] Aprobado | Vacíos V1 y V2 resueltos (RNF-007, DEC-011, DEC-012) |
 | 28/11/2026 | 4 | Especificación técnica v1.0 | Juan Andrés Pastas | [x] Aprobado | DEC-001 resuelta; DEC-013 a DEC-017; pendiente instalar JDK 17 y Maven antes de la Act. 7 |
 | | 5 | Plan de tareas v1.0 (TASK-001 a TASK-012) | | [ ] Aprobado | Confirmar supuestos S1–S4 (`review/act-5-tareas.md`) |
+| | 6 | Plan de pruebas v1.0 (TEST-001 a TEST-081) | | [ ] Aprobado | Confirmar supuestos S1–S4 (`review/act-6-pruebas.md`) |

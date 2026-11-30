@@ -9,7 +9,7 @@
 | Casos de uso | CU-006 |
 | Depende de | TASK-006 |
 | Resultado esperado | `verificarPrestable(codigo)` y `registrarPrestamo(codigo, codEst, nombreEst, fechaPrevista)` según `technical-spec.md` sec. 5 y 6. |
-| Pruebas | Se asignan en la Actividad 6 (`tests/`) |
+| Pruebas | TEST-032 a TEST-039, TEST-071, TEST-076 (`tests/test-plan.md`, sec. 8) |
 | Estado | Pendiente |
 
 ## Archivos que puede crear o modificar

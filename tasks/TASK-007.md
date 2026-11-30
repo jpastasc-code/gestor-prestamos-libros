@@ -9,7 +9,7 @@
 | Casos de uso | CU-005 |
 | Depende de | TASK-006 |
 | Resultado esperado | Libros ordenados por título, cada uno con sus ejemplares ordenados por código, y una búsqueda que filtra ese mismo resultado. |
-| Pruebas | Se asignan en la Actividad 6 (`tests/`) |
+| Pruebas | TEST-025 a TEST-031 (`tests/test-plan.md`, sec. 8) |
 | Estado | Pendiente |
 
 ## Archivos que puede crear o modificar
