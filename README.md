@@ -28,7 +28,7 @@ Aplicación de consola en **Java** para administrar el catálogo de una bibliote
 | 2 | Requisitos | Completada |
 | 3 | Producto | Completada |
 | 4 | Diseño técnico | Completada |
-| 5 | Tareas | Pendiente |
+| 5 | Tareas | Completada |
 | 6 | Pruebas | Pendiente |
 | 7 | Implementación | Pendiente |
 | 8 | Revisión | Pendiente |

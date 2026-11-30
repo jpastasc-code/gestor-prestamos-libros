@@ -13,7 +13,7 @@ Prompts del libro (Iroko, 2026) usados en el taller. Se copian tal cual y se rel
 | 3.1 | Draft requirements from intent | 2 | Usado |
 | — | Product specification (redactado por el equipo; la sec. 3.3 no trae prompt) | 3 | Usado |
 | — | Technical design (redactado por el equipo; la sec. 3.4 no trae prompt) | 4 | Usado |
-| 3.2 | Turn a spec into tasks | 5 | Pendiente |
+| 3.2 | Turn a spec into tasks | 5 | Usado |
 | 3.3 | Implement one controlled task | 7 | Pendiente |
 | 3.4 | Stage gate review | 8 | Pendiente |
 
@@ -69,6 +69,26 @@ Known business need: [paste business need]
 Known constraints: [paste constraints]
 Return a concise document with: problem statement, users, goals, core capabilities, out of scope,
 constraints, risks, and success criteria.
+```
+
+## Prompt 3.2 — Turn a spec into tasks
+```
+Use the technical specification below to create an ordered task plan.
+Technical specification: [paste spec]
+Each task must include: task ID, goal, related requirement, expected output, acceptance check,
+and do-not-change boundaries. Keep each task small enough to review.
+```
+Texto enviado en la Actividad 5, con lo que agrega el taller: `review/act-5-tareas.md`, sección 2.
+
+## Prompt 3.3 — Implement one controlled task
+```
+Implement only this task.
+Task: [paste task]
+Related requirement: [paste requirement]
+Relevant design notes: [paste design notes]
+Expected tests or checks: [paste tests]
+Boundaries: Do not change unrelated files, do not add unrequested features, and explain any
+assumption before applying it.
 ```
 
 ## Prompt 3.1 — Draft requirements from intent

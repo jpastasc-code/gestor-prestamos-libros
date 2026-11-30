@@ -1,0 +1,32 @@
+# TASK-012 · Menú de consola y arranque
+
+> Actividad 5 · Prompt 3.2 (ver `review/act-5-tareas.md`). Entrada: `docs/technical-spec.md` v1.0 y `docs/requirements.md` v1.3.
+
+| Campo | Detalle |
+|---|---|
+| Objetivo | Implementar `MenuConsola` con el menú principal de `product-spec.md` sec. 2 y completar `App`, que arma los objetos y carga los datos. |
+| Requisitos | PER-001, RNF-001, RNF-002, RNF-003, RNF-004, RNF-005, RNF-006, CU-009 |
+| Casos de uso | CU-001 a CU-009 |
+| Depende de | TASK-007, TASK-010, TASK-011 |
+| Resultado esperado | Una aplicación que se usa de principio a fin por consola: opciones 0 a 8, mensajes en español y errores que no la cierran. |
+| Pruebas | Se asignan en la Actividad 6 (`tests/`) |
+| Estado | Pendiente |
+
+## Archivos que puede crear o modificar
+
+- `src/co/edu/unal/biblioteca/consola/MenuConsola.java`
+- `src/co/edu/unal/biblioteca/App.java`
+
+Cualquier otro archivo queda fuera de esta tarea (AGENT.md, regla 3).
+
+## Criterios de aceptación
+
+- [ ] Muestra el menú con las opciones 1 a 8 y 0 = Salir, y vuelve a él después de cada operación (RNF-005)
+- [ ] Cada opción llama al servicio que le corresponde y muestra una confirmación o el mensaje de la excepción (RNF-005)
+- [ ] Una opción inválida o un error inesperado muestran un mensaje y el menú sigue (RNF-004)
+- [ ] Al iniciar sin archivo arranca vacía; con archivo dañado muestra el problema y termina con código 1 sin modificarlo (RNF-002, RNF-003)
+- [ ] El catálogo, los préstamos y las fechas se muestran con la información y el formato de HU-005-CA1, HU-009-CA1 y RNF-006
+
+## Fuera de esta tarea
+
+Colores, limpieza de pantalla, autenticación, opciones que no están en el menú aprobado

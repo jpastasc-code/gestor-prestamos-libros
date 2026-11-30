@@ -1,0 +1,30 @@
+# TASK-003 · Excepciones y reloj
+
+> Actividad 5 · Prompt 3.2 (ver `review/act-5-tareas.md`). Entrada: `docs/technical-spec.md` v1.0 y `docs/requirements.md` v1.3.
+
+| Campo | Detalle |
+|---|---|
+| Objetivo | Crear la jerarquía de excepciones y la abstracción de la fecha actual. |
+| Requisitos | RN-003, RNF-004, RNF-005 · `technical-spec.md` sec. 7 y 8 |
+| Casos de uso | Todos |
+| Depende de | TASK-001 |
+| Resultado esperado | Cuatro excepciones *unchecked* que heredan de `BibliotecaException` y guardan el mensaje para el usuario; `Reloj` con `LocalDate hoy()` y `RelojSistema` que devuelve `LocalDate.now()`. |
+| Pruebas | Se asignan en la Actividad 6 (`tests/`) |
+| Estado | Pendiente |
+
+## Archivos que puede crear o modificar
+
+- `src/co/edu/unal/biblioteca/excepciones/`: `BibliotecaException.java`, `DatoInvalidoException.java`, `NoEncontradoException.java`, `ReglaNegocioException.java`, `PersistenciaException.java`
+- `src/co/edu/unal/biblioteca/servicio/Reloj.java`, `RelojSistema.java`
+
+Cualquier otro archivo queda fuera de esta tarea (AGENT.md, regla 3).
+
+## Criterios de aceptación
+
+- [ ] Las cuatro excepciones heredan de `BibliotecaException`, que hereda de `RuntimeException`
+- [ ] `getMessage()` devuelve el mensaje en español recibido en el constructor
+- [ ] `RelojSistema.hoy()` devuelve la fecha del equipo
+
+## Fuera de esta tarea
+
+Mensajes concretos de cada error (los define la tarea que lanza la excepción)
