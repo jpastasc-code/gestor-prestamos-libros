@@ -97,7 +97,7 @@ Una o más pruebas por criterio de aceptación. Se automatizan con JUnit sobre l
 | ID | Requisito | Tarea | Condiciones iniciales | Entradas | Resultado esperado |
 |---|---|---|---|---|---|
 | TEST-044 | HU-009-CA1, DEC-012 | TASK-010 | F1 | `listarActivos()` | Dos préstamos: E-002 (prevista 30/11) y luego E-005 (prevista 01/12). No incluye el préstamo devuelto de E-001 |
-| TEST-045 | HU-009-CA2 | TASK-010 | Sin préstamos activos (solo el devuelto de E-001) | `listarActivos()` | Lista vacía |
+| TEST-045 | HU-009-CA2 | TASK-010 | F1 con los préstamos de E-002 y E-005 ya devueltos y ambos ejemplares *Disponibles* (sin préstamos activos) | `listarActivos()` | Lista vacía |
 
 ## HU-010 · Consultar préstamos vencidos
 
@@ -106,4 +106,4 @@ Una o más pruebas por criterio de aceptación. Se automatizan con JUnit sobre l
 | TEST-046 | HU-010-CA1, RN-005 | TASK-010 | F1 | `listarVencidos()` | Solo el préstamo de E-002 (prevista 30/11/2026) |
 | TEST-047 | HU-010-CA2, RN-005 | TASK-010 | F1 | `listarVencidos()` | No incluye E-005, que vence hoy |
 | TEST-048 | HU-010-CA3, RN-005 | TASK-010 | F1 | `listarVencidos()` | No incluye el préstamo de E-001, devuelto tarde el 15/11/2026 |
-| TEST-049 | HU-010-CA4 | TASK-010 | Sin préstamos vencidos (F1 sin el préstamo de E-002) | `listarVencidos()` | Lista vacía |
+| TEST-049 | HU-010-CA4 | TASK-010 | F1 con el préstamo de E-002 ya devuelto y E-002 *Disponible* (queda activo solo E-005, que vence hoy) | `listarVencidos()` | Lista vacía |

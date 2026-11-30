@@ -25,6 +25,7 @@ Cualquier otro archivo queda fuera de esta tarea (AGENT.md, regla 3).
 - [ ] Cada opción llama al servicio que le corresponde y muestra una confirmación o el mensaje de la excepción (RNF-005)
 - [ ] Una opción inválida o un error inesperado muestran un mensaje y el menú sigue (RNF-004)
 - [ ] Al iniciar sin archivo arranca vacía; con archivo dañado muestra el problema y termina con código 1 sin modificarlo (RNF-002, RNF-003)
+- [ ] `App` tiene un método `ejecutar(rutaDatos, entrada, salida)` que **devuelve** el código de salida (0 normal, 1 archivo dañado); `main` solo llama `System.exit(ejecutar(...))` con `datos/biblioteca.json`, el teclado y la pantalla. Así TEST-066 y TEST-078 se prueban sin cerrar JUnit
 - [ ] El catálogo, los préstamos y las fechas se muestran con la información y el formato de HU-005-CA1, HU-009-CA1 y RNF-006
 
 ## Fuera de esta tarea

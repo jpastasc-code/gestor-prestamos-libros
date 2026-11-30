@@ -10,7 +10,7 @@ Prueban varias piezas juntas: servicios con el archivo real y la consola con ent
 |---|---|---|---|---|---|
 | TEST-076 | RNF-001, HU-001, HU-003, HU-007 | TASK-008 | Carpeta temporal sin archivo; reloj fijo 01/12/2026 | Registrar L-01, E-001 y un préstamo; crear servicios y repositorio nuevos sobre el mismo archivo (simula cerrar y abrir) | Al recargar, L-01 existe, E-001 está *Prestado* y el préstamo está activo con sus fechas |
 | TEST-077 | RNF-001, HU-008 | TASK-009 | Igual, con el préstamo anterior | Registrar la devolución y recargar | E-001 *Disponible*; el préstamo tiene fecha de devolución 01/12/2026 |
-| TEST-078 | RNF-002, CU-009 | TASK-012 | Sin archivo | Ejecutar `App` con entrada `5`, `1`, `0` (listar catálogo y salir) | Muestra el mensaje de catálogo vacío y termina con código 0 |
+| TEST-078 | RNF-002, CU-009 | TASK-012 | Carpeta temporal sin archivo | `App.ejecutar(ruta, entrada, salida)` con entrada `5`, `1`, `0` (listar catálogo y salir) | Muestra el mensaje de catálogo vacío y **devuelve** el código 0 |
 
 ## Recorrido completo por consola (`MenuConsola` con entrada simulada)
 

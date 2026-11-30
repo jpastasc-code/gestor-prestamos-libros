@@ -1,7 +1,7 @@
 # Plan de pruebas
 
-> Actividad 6 (Iroko, 2026, cap. 3, sec. 3.6). Entradas: `docs/requirements.md` v1.3, `docs/product-spec.md` v1.0 y `tasks/` v1.0. Proceso y revisión: `review/act-6-pruebas.md`.
-> **Versión:** 1.0 · **Estado:** [ ] Aprobado por el equipo
+> Actividad 6 (Iroko, 2026, cap. 3, sec. 3.6). Entradas: `docs/requirements.md` v1.3, `docs/product-spec.md` v1.0 y `tasks/` v1.1. Proceso y revisión: `review/act-6-pruebas.md`.
+> **Versión:** 1.1 · **Estado:** [x] Aprobado por el equipo
 
 ## 1. Objetivo
 Comprobar, antes de escribir código, cómo se verificará cada criterio de aceptación, regla de negocio y requisito no funcional. Las pruebas se escriben **desde los requisitos**, no desde el código, y la implementación (Act. 7) se acepta solo si las pasa.
@@ -16,10 +16,12 @@ Comprobar, antes de escribir código, cómo se verificará cada criterio de acep
 | **Total** | | | **81** |
 
 ## 3. Entorno y herramientas
-- Java 17, Maven y JUnit 5 (DEC-001, DEC-013, DEC-014). Se ejecutan con `mvn test`.
+- Java 17, Maven y JUnit 5 (DEC-001, DEC-013, DEC-014). Se ejecutan con `mvnw.cmd test` (Maven Wrapper, TASK-001).
 - Clases de prueba en `tests/java/co/edu/unal/biblioteca/`, en el mismo paquete que la clase probada (`servicio/CatalogoServicioTest.java`, etc.).
 - Cada prueba JUnit lleva el ID en su nombre visible: `@DisplayName("TEST-031 · Rechaza prestar un ejemplar ya prestado")`. Así la salida de `mvn test` sirve como evidencia de la Act. 7.
 - Las pruebas con archivos usan una carpeta temporal (`@TempDir`) y nunca tocan `datos/biblioteca.json`.
+- Las pruebas de arranque no llaman a `main` (su `System.exit` cerraría las pruebas): usan `App.ejecutar(ruta, entrada, salida)`, que devuelve el código de salida (TASK-012).
+- Si unos datos de partida cambian F1, deben respetar la invariante DEC-016: un ejemplar está *Prestado* si y solo si tiene un préstamo activo.
 
 ## 4. Dobles de prueba
 | Doble | Reemplaza a | Uso |
@@ -57,7 +59,7 @@ Así un mismo conjunto cubre los cuatro estados que importan para las consultas:
 
 ## 6. Criterios de entrada y salida
 - **Entrada (para empezar una tarea en la Act. 7):** la tarea y sus pruebas están aprobadas.
-- **Salida (para cerrar una tarea):** todas sus pruebas pasan con `mvn test`, sin modificar ni eliminar pruebas para que pasen (AGENT.md, regla 7), y el resultado se registra en la tarea.
+- **Salida (para cerrar una tarea):** todas sus pruebas pasan con `mvnw.cmd test`, sin modificar ni eliminar pruebas para que pasen (AGENT.md, regla 7), y el resultado se registra en la tarea.
 - **Salida (para la Act. 8):** las 81 pruebas pasan y cada requisito tiene al menos una prueba en verde.
 
 ## 7. Lo que no se automatiza
@@ -116,3 +118,9 @@ Así un mismo conjunto cubre los cuatro estados que importan para las consultas:
 | RNF-006 | TEST-055, TEST-056, TEST-058, TEST-061, TEST-079 |
 | RNF-007 | TEST-067 a TEST-073 |
 | PER-001 | Revisión manual (sec. 7) |
+
+## Historial de versiones
+| Versión | Fecha | Cambio |
+|---|---|---|
+| 1.0 | 29/11/2026 | Plan inicial (81 pruebas) |
+| 1.1 | 30/11/2026 | Revisión del equipo (A1 a A4): TEST-066 y TEST-078 usan `App.ejecutar` y carpeta temporal; TEST-073 provoca el fallo con una carpeta `.tmp`; TEST-045 y TEST-049 respetan DEC-016; `mvnw.cmd` y `tasks/` v1.1 (IA-012) |

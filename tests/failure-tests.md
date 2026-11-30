@@ -10,7 +10,7 @@ Comprueban que la aplicación falla de forma controlada: archivo dañado, fallo 
 |---|---|---|---|---|---|
 | TEST-064 | RNF-003 | TASK-004 | Archivo con texto que no es JSON (`{libros: [`) | `cargar()` | `PersistenciaException`; el archivo no cambia |
 | TEST-065 | RNF-003 | TASK-004 | Archivo JSON con un ejemplar cuyo `idLibro` no existe | `cargar()` | `PersistenciaException`; el archivo no cambia |
-| TEST-066 | RNF-003 | TASK-012 | Archivo dañado en `datos/biblioteca.json` | Ejecutar `App` | Muestra el problema, termina con código 1 y el archivo queda igual |
+| TEST-066 | RNF-003 | TASK-012 | Archivo dañado en una carpeta temporal (`@TempDir`) | `App.ejecutar(ruta, entrada, salida)` | Muestra el problema, **devuelve** el código 1 y el archivo queda igual |
 
 ## Fallo al guardar (RNF-007, DEC-017)
 
@@ -22,7 +22,7 @@ Comprueban que la aplicación falla de forma controlada: archivo dañado, fallo 
 | TEST-070 | RNF-007 | TASK-006 | Igual | `darDeBaja("E-001")` y `cambiarModalidad("E-001")` | `PersistenciaException` en ambos; E-001 sigue *Disponible* y *Prestable* |
 | TEST-071 | RNF-007 | TASK-008 | Igual | `registrarPrestamo("E-001", "20231004", "Sara Díaz", 08/12/2026)` | `PersistenciaException`; no hay préstamo nuevo y E-001 sigue *Disponible* |
 | TEST-072 | RNF-007 | TASK-009 | Igual | `registrarDevolucion("E-002")` | `PersistenciaException`; el préstamo sigue activo y E-002 sigue *Prestado* |
-| TEST-073 | RNF-007, DEC-017 | TASK-004 | Ruta de archivo dentro de una carpeta sin permiso de escritura, con un archivo válido previo | `guardar(datos)` | `PersistenciaException`; el archivo previo queda intacto y no queda un `.tmp` a medias |
+| TEST-073 | RNF-007, DEC-017 | TASK-004 | Carpeta temporal con un `biblioteca.json` válido previo y una **carpeta** llamada `biblioteca.json.tmp` (impide crear el archivo temporal en cualquier sistema operativo) | `guardar(datos)` | `PersistenciaException`; `biblioteca.json` queda igual byte a byte |
 
 ## Entradas inválidas en la consola (RNF-004)
 
