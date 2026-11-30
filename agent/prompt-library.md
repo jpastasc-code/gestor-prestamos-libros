@@ -13,7 +13,7 @@ Prompts del libro (Iroko, 2026) usados en el taller. Se copian tal cual y se rel
 | 3.1 | Draft requirements from intent | 2 | Usado |
 | — | Product specification (redactado por el equipo; la sec. 3.3 no trae prompt) | 3 | Usado |
 | — | Technical design (redactado por el equipo; la sec. 3.4 no trae prompt) | 4 | Usado |
-| 3.2 | Turn a spec into tasks | 5 | Usado (texto exacto del libro pendiente de copiar; ver `review/act-5-tareas.md`) |
+| 3.2 | Turn a spec into tasks | 5 | Usado |
 | — | Test planning (redactado por el equipo; la sec. 3.6 no trae prompt) | 6 | Usado |
 | 3.3 | Implement one controlled task | 7 | Pendiente |
 | 3.4 | Stage gate review | 8 | Pendiente |
@@ -72,6 +72,26 @@ Return a concise document with: problem statement, users, goals, core capabiliti
 constraints, risks, and success criteria.
 ```
 
+## Prompt 3.2 — Turn a spec into tasks
+```
+Use the technical specification below to create an ordered task plan.
+Technical specification: [paste spec]
+Each task must include: task ID, goal, related requirement, expected output, acceptance check,
+and do-not-change boundaries. Keep each task small enough to review.
+```
+Texto enviado en la Actividad 5, con lo que agrega el taller: `review/act-5-tareas.md`, sección 2.
+
+## Prompt 3.3 — Implement one controlled task
+```
+Implement only this task.
+Task: [paste task]
+Related requirement: [paste requirement]
+Relevant design notes: [paste design notes]
+Expected tests or checks: [paste tests]
+Boundaries: Do not change unrelated files, do not add unrequested features, and explain any
+assumption before applying it.
+```
+
 ## Prompt 3.1 — Draft requirements from intent
 ```
 Use this Engineering Intent Document to draft clear software requirements.
@@ -86,9 +106,6 @@ Ver texto completo en `review/act-3-producto.md`, sección 1.
 
 ## Prompt de la Actividad 4 — Technical design (propio)
 Ver texto completo en `review/act-4-diseno.md`, sección 2.
-
-## Prompt de la Actividad 5 — Turn a spec into tasks (3.2)
-Ver el texto usado en `review/act-5-tareas.md`, sección 2. **Pendiente:** pegar aquí el texto exacto del libro.
 
 ## Prompt de la Actividad 6 — Test planning (propio)
 Ver texto completo en `review/act-6-pruebas.md`, sección 2.
