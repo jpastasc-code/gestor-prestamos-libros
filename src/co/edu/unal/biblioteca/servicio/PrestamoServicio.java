@@ -1,0 +1,61 @@
+package co.edu.unal.biblioteca.servicio;
+
+import co.edu.unal.biblioteca.excepciones.*;
+import co.edu.unal.biblioteca.modelo.*;
+import co.edu.unal.biblioteca.persistencia.RepositorioBiblioteca;
+import java.time.LocalDate;
+import java.util.*;
+
+public class PrestamoServicio {
+  private final DatosBiblioteca datos;
+  private final RepositorioBiblioteca repo;
+  private final Reloj reloj;
+  private final CatalogoServicio catalogo;
+
+  public PrestamoServicio(
+      DatosBiblioteca datos, RepositorioBiblioteca repo, Reloj reloj, CatalogoServicio catalogo) {
+    this.datos = datos;
+    this.repo = repo;
+    this.reloj = reloj;
+    this.catalogo = catalogo;
+  }
+
+  public Ejemplar verificarPrestable(String codigo) {
+    Ejemplar e = catalogo.buscarEjemplar(codigo);
+    if (e.getEstado() == EstadoEjemplar.PRESTADO)
+      throw new ReglaNegocioException("El ejemplar ya está prestado.");
+    if (e.getEstado() == EstadoEjemplar.DADO_DE_BAJA)
+      throw new ReglaNegocioException("El ejemplar está dado de baja.");
+    if (e.getModalidad() == Modalidad.SOLO_CONSULTA)
+      throw new ReglaNegocioException("El ejemplar es de consulta en sala.");
+    return e;
+  }
+
+  private static String obligatorio(String s, String campo) {
+    if (s == null || s.isBlank())
+      throw new DatoInvalidoException("El campo " + campo + " es obligatorio.");
+    return s.trim();
+  }
+
+  public Prestamo registrarPrestamo(
+      String codigo, String codEst, String nombreEst, LocalDate fechaPrevista) {
+    Ejemplar e = verificarPrestable(codigo);
+    String c = obligatorio(codEst, "código del estudiante"),
+        n = obligatorio(nombreEst, "nombre del estudiante");
+    LocalDate hoy = reloj.hoy();
+    if (fechaPrevista == null || fechaPrevista.isBefore(hoy))
+      throw new DatoInvalidoException(
+          "La fecha prevista no puede ser anterior a hoy ni estar vacía.");
+    Prestamo p = new Prestamo(e.getCodigo(), c, n, hoy, fechaPrevista, null);
+    datos.getPrestamos().add(p);
+    e.setEstado(EstadoEjemplar.PRESTADO);
+    try {
+      repo.guardar(datos);
+    } catch (PersistenciaException ex) {
+      datos.getPrestamos().remove(p);
+      e.setEstado(EstadoEjemplar.DISPONIBLE);
+      throw ex;
+    }
+    return p;
+  }
+}
