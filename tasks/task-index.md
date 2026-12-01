@@ -8,7 +8,7 @@ Orden de implementación: cada tarea solo depende de tareas anteriores. Una tare
 | Orden | Tarea | Requisitos | CU | Depende de | Estado |
 |---|---|---|---|---|---|
 | 1 | [TASK-001](TASK-001.md) · Proyecto Maven, wrapper y punto de entrada | RES-001, RES-002 · DEC-001, DEC-013, DEC-014 | — | Ninguna | Verificada localmente |
-| 2 | [TASK-002](TASK-002.md) · Modelo de datos | RN-005, RN-007, RN-009, RN-012 · DEC-016 | Todos | TASK-001 | Pendiente |
+| 2 | [TASK-002](TASK-002.md) · Modelo de datos | RN-005, RN-007, RN-009, RN-012 · DEC-016 | Todos | TASK-001 | Verificada localmente |
 | 3 | [TASK-003](TASK-003.md) · Excepciones y reloj | RN-003, RNF-004, RNF-005 · `technical-spec.md` sec. 7 y 8 | Todos | TASK-001 | Pendiente |
 | 4 | [TASK-004](TASK-004.md) · Persistencia en JSON | RNF-001, RNF-002, RNF-003 · DEC-013, DEC-016, DEC-017 | CU-009 | TASK-002, TASK-003 | Pendiente |
 | 5 | [TASK-005](TASK-005.md) · Registrar y editar libros | HU-001, HU-002, RN-006, RN-007, RN-011, RNF-001, RNF-007 · DEC-017 | CU-001, CU-002 | TASK-002, TASK-003, TASK-004 | Pendiente |
