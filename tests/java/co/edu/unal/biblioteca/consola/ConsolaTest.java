@@ -135,4 +135,32 @@ class ConsolaTest {
             "E-004 | Dado de baja | Prestable",
             "E-005 | Prestado | Prestable")) assertTrue(s.contains(t), t);
   }
+
+  @Test
+  @DisplayName("TEST-087 · La consola informa el límite y vuelve al menú")
+  void test087() {
+    var datos = new DatosBiblioteca();
+    var repo = new RepositorioPrueba(datos);
+    var catalogo = new CatalogoServicio(datos, repo);
+    var prestamos = new PrestamoServicio(datos, repo, () -> HOY, catalogo);
+    catalogo.registrarLibro("L-01", "Rayuela", "Julio Cortázar");
+    for (String codigo : List.of("E-01", "E-02", "E-03", "E-04")) {
+      catalogo.registrarEjemplar("L-01", codigo, PRESTABLE);
+    }
+    for (String codigo : List.of("E-01", "E-02", "E-03")) {
+      prestamos.registrarPrestamo(codigo, "ID-01", "Ana", HOY);
+    }
+
+    menu(datos, "6\nE-04\nID-01\nAna\n01/12/2026\n8\n1\n0\n");
+
+    String salida = texto();
+    int rechazo = salida.indexOf("límite de tres préstamos activos");
+    assertTrue(rechazo >= 0);
+    assertTrue(salida.indexOf("0. Salir", rechazo) > rechazo);
+    assertTrue(salida.contains("E-01 | Rayuela | ID-01 | Ana"));
+    assertTrue(salida.contains("E-02 | Rayuela | ID-01 | Ana"));
+    assertTrue(salida.contains("E-03 | Rayuela | ID-01 | Ana"));
+    assertFalse(salida.contains("E-04 | Rayuela"));
+    assertEquals(3, prestamos.listarActivos().size());
+  }
 }

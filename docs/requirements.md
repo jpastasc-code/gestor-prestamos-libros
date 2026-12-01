@@ -129,7 +129,7 @@ Como bibliotecario, quiero ver los préstamos vencidos, para contactar a los est
 | RN-010 | Todo ejemplar pertenece a exactamente un libro registrado |
 | RN-011 | Identificador, título, autor, código de ejemplar, modalidad, código y nombre del estudiante son obligatorios: no pueden estar vacíos ni contener solo espacios |
 | RN-012 | Todo ejemplar tiene una modalidad, *Prestable* o *Solo consulta*, que se asigna al registrarlo. Solo se puede cambiar cuando el ejemplar está *Disponible* |
-| RN-013 | Un estudiante puede tener como máximo tres préstamos activos simultáneos. Se identifica por su código. Cuentan los préstamos sin devolución, incluidos los vencidos. Una devolución libera un cupo al quedar registrada |
+| RN-013 | Un estudiante puede tener como máximo tres préstamos activos simultáneos. Se identifica por su código. Cuentan los préstamos sin devolución, incluidos los vencidos. Un préstamo deja de contar al registrarse su devolución |
 
 ## 3. Permisos
 | ID | Permiso |
