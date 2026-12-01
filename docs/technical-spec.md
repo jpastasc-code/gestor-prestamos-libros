@@ -1,7 +1,7 @@
 # Especificación técnica
 
 > Actividad 4 (Iroko, 2026, cap. 3, sec. 3.4). Entradas: `docs/requirements.md` v1.3 y `docs/product-spec.md` v1.0. Proceso y revisión: `review/act-4-diseno.md`.
-> **Versión:** 1.0 · **Estado:** [x] Aprobado por el equipo
+> **Versión:** 1.1 · **Estado:** RN-013 incorporada en la Actividad 9, pendiente de revisión del equipo. La versión 1.0 fue aprobada.
 
 ## 1. Tecnología
 | Elemento | Decisión | DEC |
@@ -103,7 +103,7 @@ datos/biblioteca.json                (se crea al ejecutar; no se versiona)
 | `CatalogoServicio.listarCatalogo()` | CU-005 | Libros ordenados por título, cada uno con sus ejemplares ordenados por código |
 | `CatalogoServicio.buscarLibros(texto)` | CU-005 | Igual que el listado, filtrado · DatoInvalido (texto vacío) |
 | `PrestamoServicio.verificarPrestable(codigo)` | CU-006 paso 2 | `Ejemplar` · NoEncontrado, ReglaNegocio (prestado / baja / solo consulta) |
-| `PrestamoServicio.registrarPrestamo(codigo, codEst, nombreEst, fechaPrevista)` | CU-006 | `Prestamo` · las anteriores + DatoInvalido (estudiante vacío, fecha anterior a hoy) |
+| `PrestamoServicio.registrarPrestamo(codigo, codEst, nombreEst, fechaPrevista)` | CU-006 | `Prestamo` · las anteriores + DatoInvalido (estudiante vacío, fecha anterior a hoy) + ReglaNegocio (límite de préstamos activos) |
 | `PrestamoServicio.buscarPrestamoActivo(codigo)` | CU-007 paso 2 | `Prestamo` · NoEncontrado, ReglaNegocio (sin préstamo activo) |
 | `PrestamoServicio.registrarDevolucion(codigo)` | CU-007 | `Prestamo` cerrado · las anteriores |
 | `PrestamoServicio.listarActivos()` | CU-008 | Préstamos activos por fecha prevista ascendente |
@@ -120,6 +120,7 @@ Los servicios devuelven datos y lanzan excepciones; nunca imprimen. Para mostrar
 | RN-010 ejemplar con libro | `CatalogoServicio.registrarEjemplar` | El libro debe existir |
 | RN-001, RN-002, RN-012 préstamo | `PrestamoServicio.verificarPrestable` | Estado `DISPONIBLE` y modalidad `PRESTABLE`; si no, ReglaNegocio con el motivo |
 | RN-004 fecha prevista | `PrestamoServicio.registrarPrestamo` | `fechaPrevista.isBefore(reloj.hoy())` → DatoInvalido |
+| RN-013 límite por estudiante | `PrestamoServicio.registrarPrestamo` | Después de validar los datos y antes de modificar el estado, cuenta en la lista los préstamos sin devolución con igual código de estudiante, comparado con `trim()` y distinguiendo mayúsculas. Con tres o más lanza `ReglaNegocioException`. DEC-018 conserva el formato JSON |
 | RNF-006 formato de fecha | `LectorEntrada` | `DateTimeFormatter` `dd/MM/uuuu` con `ResolverStyle.STRICT` (rechaza 31/02/2026) → DatoInvalido |
 | RN-008, RN-012 baja y modalidad | `CatalogoServicio` | Solo si el estado es `DISPONIBLE` |
 | Opción de menú | `LectorEntrada` | Debe ser un número dentro de las opciones; si no, error y se repite el menú (RNF-004) |

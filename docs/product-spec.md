@@ -1,7 +1,7 @@
 # Especificación del producto
 
 > Actividad 3 (Iroko, 2026, cap. 3, sec. 3.3). Entrada: `docs/requirements.md` v1.3. Proceso y revisión: `review/act-3-producto.md`.
-> **Versión:** 1.0 · **Estado:** [x] Aprobado por el equipo
+> **Versión:** 1.1 · **Estado:** CU-006 actualizado para la Actividad 9, pendiente de revisión del equipo. La versión 1.0 fue aprobada.
 
 ## 1. Rol y objetivo del usuario
 | Rol | Objetivo general |
@@ -160,7 +160,7 @@
 |---|---|
 | Actor / objetivo | Bibliotecario / entregar un ejemplar a un estudiante con fecha de devolución |
 | HU relacionadas | HU-007 |
-| Reglas | RN-001, RN-002, RN-003, RN-004, RN-011, RN-012 |
+| Reglas | RN-001, RN-002, RN-003, RN-004, RN-011, RN-012, RN-013 |
 | Precondiciones | El ejemplar está registrado, *Disponible* y *Prestable* |
 | Postcondiciones | Existe un préstamo activo con fecha de préstamo = hoy; el ejemplar queda *Prestado* |
 
@@ -169,7 +169,7 @@
 2. El sistema verifica que se pueda prestar y muestra el título del libro.
 3. El sistema pide código y nombre del estudiante y la fecha prevista de devolución (DD/MM/AAAA).
 4. El bibliotecario ingresa los datos.
-5. El sistema valida, registra el préstamo con la fecha de hoy, marca el ejemplar como *Prestado* y muestra confirmación.
+5. El sistema valida los datos y comprueba que el estudiante tenga menos de tres préstamos activos. Registra el préstamo con la fecha de hoy, marca el ejemplar como *Prestado* y muestra confirmación.
 
 **Flujos alternativos y excepciones**
 | ID | Paso | Condición | Resultado |
@@ -182,6 +182,7 @@
 | E6 | 5 | Fecha con formato inválido | Rechaza indicando el formato DD/MM/AAAA |
 | E7 | 5 | Fecha prevista anterior a hoy | Rechaza: "la fecha prevista no puede ser anterior a hoy" |
 | A1 | 5 | Fecha prevista igual a hoy | Se acepta (préstamo por el día) |
+| E8 | 5 | El estudiante tiene tres o más préstamos activos | Informa el límite de tres préstamos activos, conserva los datos y vuelve al menú principal |
 
 ---
 

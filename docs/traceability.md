@@ -9,7 +9,7 @@
 | HU-011 · Cambiar modalidad de un ejemplar | CU-004 | TASK-006 | TEST-021 a TEST-024 | CatalogoServicio | Verificada por pruebas automatizadas |
 | HU-005 · Listar catálogo | CU-005 | TASK-007 | TEST-025 a TEST-027, TEST-081 | CatalogoServicio | Verificada por pruebas automatizadas |
 | HU-006 · Buscar libros | CU-005 | TASK-007 | TEST-028 a TEST-031 | CatalogoServicio | Verificada por pruebas automatizadas |
-| HU-007 · Registrar préstamo | CU-006 | TASK-008 | TEST-032 a TEST-039, TEST-043, TEST-056, TEST-076, TEST-079, TEST-080 | PrestamoServicio | Verificada por pruebas automatizadas |
+| HU-007 · Registrar préstamo | CU-006 | TASK-008, TASK-013 | TEST-032 a TEST-039, TEST-043, TEST-056, TEST-076, TEST-079, TEST-080, TEST-082, TEST-083, TEST-087 | PrestamoServicio | Casos previos verificados. Evolución planificada |
 | HU-008 · Registrar devolución | CU-007 | TASK-009 | TEST-040 a TEST-043, TEST-077 | PrestamoServicio | Verificada por pruebas automatizadas |
 | HU-009 · Consultar préstamos activos | CU-008 | TASK-010 | TEST-044, TEST-045, TEST-079 | PrestamoServicio | Verificada por pruebas automatizadas |
 | HU-010 · Consultar préstamos vencidos | CU-008 | TASK-002, TASK-010 | TEST-046 a TEST-049 | PrestamoServicio, Prestamo | Verificada por pruebas automatizadas |
@@ -25,6 +25,7 @@
 | RN-010 | CU-003 | TASK-006 | TEST-011, TEST-013 | CatalogoServicio | Verificada por pruebas automatizadas |
 | RN-011 | CU-001, CU-002, CU-003, CU-006 | TASK-005, TASK-006, TASK-008 | TEST-004, TEST-005, TEST-015, TEST-039 | CatalogoServicio, PrestamoServicio | Verificada por pruebas automatizadas |
 | RN-012 | CU-003, CU-004, CU-005, CU-006 | TASK-002, TASK-006, TASK-008 | TEST-012, TEST-016, TEST-021, TEST-022, TEST-038, TEST-053 | Modalidad, CatalogoServicio, PrestamoServicio | Verificada por pruebas automatizadas |
+| RN-013 · Máximo de tres préstamos activos por estudiante | CU-006 | TASK-013 | TEST-082 a TEST-087 | PrestamoServicio, MenuConsola | Planificada |
 | PER-001 | Todos | TASK-012 | Revisión manual (`tests/test-plan.md` sec. 7) | App | Verificada en el recorrido de la Actividad 8 |
 | RNF-001 | CU-009 y todos los que modifican datos | TASK-004 a TASK-009, TASK-012 | TEST-060, TEST-076, TEST-077 | RepositorioJson, servicios | Verificada por pruebas automatizadas |
 | RNF-002 | CU-009 | TASK-004, TASK-012 | TEST-059, TEST-078 | RepositorioJson | Verificada por pruebas automatizadas |

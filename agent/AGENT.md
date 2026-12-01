@@ -11,7 +11,7 @@ Aplicación de consola en **Java** para una biblioteca universitaria pequeña. U
 **Stack:** Java 17 · Maven (código en `src/`, pruebas en `tests/java/`) · JUnit 5 · Gson. No agregar otras dependencias (DEC-013).
 
 ## Fase actual
-`Actividad 8 — Revisión y preparación para la entrega`
+`Actividad 9 — Mantenimiento y evolución`
 (Actualizar en cada fase: 1 Intención · 2 Requisitos · 3 Producto · 4 Diseño · 5 Tareas · 6 Pruebas · 7 Implementación · 8 Revisión · 9 Evolución)
 
 ## Carpetas
