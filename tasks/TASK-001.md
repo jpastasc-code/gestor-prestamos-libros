@@ -10,7 +10,7 @@
 | Depende de | Ninguna |
 | Resultado esperado | `mvnw.cmd test` compila y ejecuta las pruebas; `mvnw.cmd package` genera un JAR ejecutable que **incluye sus dependencias** (Gson), con `App` como clase principal. |
 | Pruebas | Ninguna propia: se comprueba al compilar y ejecutar `mvnw.cmd test` (criterios de aceptación de esta tarea) |
-| Estado | Pendiente |
+| Estado | Implementada y verificada localmente. Revisión del equipo pendiente. |
 
 ## Archivos que puede crear o modificar
 
@@ -32,3 +32,9 @@ Cualquier otro archivo queda fuera de esta tarea (AGENT.md, regla 3).
 ## Fuera de esta tarea
 
 Clases del modelo, servicios o consola; `.gitignore` (ya ignora `target/` y `datos/`); otras dependencias o plugins que no sean los de compilar, probar, empaquetar con dependencias y el wrapper
+
+## Resultado de implementación
+
+`mvnw.cmd -B -ntp clean test` terminó con código 0. Casos ejecutados: ProyectoTest (arranque de JUnit). Regresión acumulada: 1 ejecuciones, 0 fallos, 0 errores, 0 omitidas. [Registro de Maven](../review/actividad-7/TASK-001.txt).
+
+El JAR incluye Gson y el punto de entrada. Salida 0. Imprimió «Gestor de préstamos de libros».
