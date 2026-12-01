@@ -60,4 +60,62 @@ public class CatalogoServicio {
     }
     return l;
   }
+
+  public Ejemplar registrarEjemplar(String idLibro, String codigo, Modalidad modalidad) {
+    Libro l = libro(idLibro);
+    String clave = obligatorio(codigo, "código de ejemplar");
+    if (modalidad == null) throw new DatoInvalidoException("Modalidad no válida.");
+    if (datos.getEjemplares().stream().anyMatch(e -> e.getCodigo().equals(clave)))
+      throw new ReglaNegocioException("Código ya registrado: " + clave);
+    Ejemplar e = new Ejemplar(clave, l.getId(), EstadoEjemplar.DISPONIBLE, modalidad);
+    datos.getEjemplares().add(e);
+    try {
+      repo.guardar(datos);
+    } catch (PersistenciaException ex) {
+      datos.getEjemplares().remove(e);
+      throw ex;
+    }
+    return e;
+  }
+
+  public Ejemplar buscarEjemplar(String codigo) {
+    return datos.getEjemplares().stream()
+        .filter(e -> e.getCodigo().equals(codigo == null ? null : codigo.trim()))
+        .findFirst()
+        .orElseThrow(() -> new NoEncontradoException("Ejemplar no encontrado: " + codigo));
+  }
+
+  private void disponible(Ejemplar e) {
+    if (e.getEstado() == EstadoEjemplar.PRESTADO)
+      throw new ReglaNegocioException("El ejemplar tiene un préstamo activo.");
+    if (e.getEstado() == EstadoEjemplar.DADO_DE_BAJA)
+      throw new ReglaNegocioException("El ejemplar está dado de baja.");
+  }
+
+  public Ejemplar darDeBaja(String codigo) {
+    Ejemplar e = buscarEjemplar(codigo);
+    disponible(e);
+    e.setEstado(EstadoEjemplar.DADO_DE_BAJA);
+    try {
+      repo.guardar(datos);
+    } catch (PersistenciaException ex) {
+      e.setEstado(EstadoEjemplar.DISPONIBLE);
+      throw ex;
+    }
+    return e;
+  }
+
+  public Ejemplar cambiarModalidad(String codigo) {
+    Ejemplar e = buscarEjemplar(codigo);
+    disponible(e);
+    Modalidad anterior = e.getModalidad();
+    e.setModalidad(anterior == Modalidad.PRESTABLE ? Modalidad.SOLO_CONSULTA : Modalidad.PRESTABLE);
+    try {
+      repo.guardar(datos);
+    } catch (PersistenciaException ex) {
+      e.setModalidad(anterior);
+      throw ex;
+    }
+    return e;
+  }
 }
