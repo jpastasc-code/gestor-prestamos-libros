@@ -58,4 +58,27 @@ public class PrestamoServicio {
     }
     return p;
   }
+
+  public Prestamo buscarPrestamoActivo(String codigo) {
+    Ejemplar e = catalogo.buscarEjemplar(codigo);
+    return datos.getPrestamos().stream()
+        .filter(p -> p.getCodigoEjemplar().equals(e.getCodigo()) && p.estaActivo())
+        .findFirst()
+        .orElseThrow(() -> new ReglaNegocioException("El ejemplar no tiene un préstamo activo."));
+  }
+
+  public Prestamo registrarDevolucion(String codigo) {
+    Prestamo p = buscarPrestamoActivo(codigo);
+    Ejemplar e = catalogo.buscarEjemplar(codigo);
+    p.setFechaDevolucion(reloj.hoy());
+    e.setEstado(EstadoEjemplar.DISPONIBLE);
+    try {
+      repo.guardar(datos);
+    } catch (PersistenciaException ex) {
+      p.setFechaDevolucion(null);
+      e.setEstado(EstadoEjemplar.PRESTADO);
+      throw ex;
+    }
+    return p;
+  }
 }
