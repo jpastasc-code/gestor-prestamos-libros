@@ -118,4 +118,39 @@ public class CatalogoServicio {
     }
     return e;
   }
+
+  public record VistaLibro(Libro libro, List<Ejemplar> ejemplares, long disponibles) {}
+
+  public List<VistaLibro> listarCatalogo() {
+    return datos.getLibros().stream()
+        .sorted(Comparator.comparing(Libro::getTitulo, String.CASE_INSENSITIVE_ORDER))
+        .map(
+            l -> {
+              List<Ejemplar> es =
+                  datos.getEjemplares().stream()
+                      .filter(e -> e.getIdLibro().equals(l.getId()))
+                      .sorted(Comparator.comparing(Ejemplar::getCodigo))
+                      .toList();
+              return new VistaLibro(
+                  l,
+                  es,
+                  es.stream()
+                      .filter(
+                          e ->
+                              e.getEstado() == EstadoEjemplar.DISPONIBLE
+                                  && e.getModalidad() == Modalidad.PRESTABLE)
+                      .count());
+            })
+        .toList();
+  }
+
+  public List<VistaLibro> buscarLibros(String texto) {
+    String t = obligatorio(texto, "búsqueda").toLowerCase(Locale.ROOT);
+    return listarCatalogo().stream()
+        .filter(
+            v ->
+                v.libro().getTitulo().toLowerCase(Locale.ROOT).contains(t)
+                    || v.libro().getAutor().toLowerCase(Locale.ROOT).contains(t))
+        .toList();
+  }
 }
