@@ -81,4 +81,16 @@ public class PrestamoServicio {
     }
     return p;
   }
+
+  public List<Prestamo> listarActivos() {
+    return datos.getPrestamos().stream()
+        .filter(Prestamo::estaActivo)
+        .sorted(Comparator.comparing(Prestamo::getFechaPrevista))
+        .toList();
+  }
+
+  public List<Prestamo> listarVencidos() {
+    LocalDate hoy = reloj.hoy();
+    return listarActivos().stream().filter(p -> p.estaVencido(hoy)).toList();
+  }
 }
