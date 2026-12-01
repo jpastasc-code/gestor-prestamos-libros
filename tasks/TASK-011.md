@@ -10,7 +10,7 @@
 | Depende de | TASK-003 |
 | Resultado esperado | Métodos para leer texto, leer una opción dentro de un rango y leer una fecha DD/MM/AAAA estricta. |
 | Pruebas | TEST-055 a TEST-058 (`tests/test-plan.md`, sec. 8) |
-| Estado | Pendiente |
+| Estado | Implementada y verificada localmente. Revisión del equipo pendiente. |
 
 ## Archivos que puede crear o modificar
 
@@ -28,3 +28,7 @@ Cualquier otro archivo queda fuera de esta tarea (AGENT.md, regla 3).
 ## Fuera de esta tarea
 
 Reglas de negocio (fecha anterior a hoy se valida en TASK-008)
+
+## Resultado de implementación
+
+`mvnw.cmd -B -ntp clean test` terminó con código 0. Casos ejecutados: TEST-055, TEST-056, TEST-057, TEST-058. Regresión acumulada: 83 ejecuciones, 0 fallos, 0 errores, 0 omitidas. [Registro de Maven](../review/actividad-7/TASK-011.txt).
