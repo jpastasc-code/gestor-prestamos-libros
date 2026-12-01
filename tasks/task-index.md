@@ -18,7 +18,7 @@ Orden de implementación: cada tarea solo depende de tareas anteriores. Una tare
 | 9 | [TASK-009](TASK-009.md) · Registrar devolución | HU-008, RN-001, RN-003, RNF-001, RNF-007 | CU-007 | TASK-008 | Verificada localmente |
 | 10 | [TASK-010](TASK-010.md) · Consultar préstamos activos y vencidos | HU-009, HU-010, RN-005 · DEC-012 | CU-008 | TASK-009 | Verificada localmente |
 | 11 | [TASK-011](TASK-011.md) · Lectura de entradas por consola | RNF-004, RNF-006, HU-007-CA6 | Todos | TASK-003 | Verificada localmente |
-| 12 | [TASK-012](TASK-012.md) · Menú de consola y arranque | PER-001, RNF-001, RNF-002, RNF-003, RNF-004, RNF-005, RNF-006, CU-009 | CU-001 a CU-009 | TASK-007, TASK-010, TASK-011 | Pendiente |
+| 12 | [TASK-012](TASK-012.md) · Menú de consola y arranque | PER-001, RNF-001, RNF-002, RNF-003, RNF-004, RNF-005, RNF-006, CU-009 | CU-001 a CU-009 | TASK-007, TASK-010, TASK-011 | Verificada localmente |
 
 ## Dependencias
 
