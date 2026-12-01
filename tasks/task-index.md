@@ -11,7 +11,7 @@ Orden de implementación: cada tarea solo depende de tareas anteriores. Una tare
 | 2 | [TASK-002](TASK-002.md) · Modelo de datos | RN-005, RN-007, RN-009, RN-012 · DEC-016 | Todos | TASK-001 | Verificada localmente |
 | 3 | [TASK-003](TASK-003.md) · Excepciones y reloj | RN-003, RNF-004, RNF-005 · `technical-spec.md` sec. 7 y 8 | Todos | TASK-001 | Verificada localmente |
 | 4 | [TASK-004](TASK-004.md) · Persistencia en JSON | RNF-001, RNF-002, RNF-003 · DEC-013, DEC-016, DEC-017 | CU-009 | TASK-002, TASK-003 | Verificada localmente |
-| 5 | [TASK-005](TASK-005.md) · Registrar y editar libros | HU-001, HU-002, RN-006, RN-007, RN-011, RNF-001, RNF-007 · DEC-017 | CU-001, CU-002 | TASK-002, TASK-003, TASK-004 | Pendiente |
+| 5 | [TASK-005](TASK-005.md) · Registrar y editar libros | HU-001, HU-002, RN-006, RN-007, RN-011, RNF-001, RNF-007 · DEC-017 | CU-001, CU-002 | TASK-002, TASK-003, TASK-004 | Verificada localmente |
 | 6 | [TASK-006](TASK-006.md) · Gestionar ejemplares | HU-003, HU-004, HU-011, RN-006, RN-008, RN-010, RN-011, RN-012, RNF-007 | CU-003, CU-004 | TASK-005 | Pendiente |
 | 7 | [TASK-007](TASK-007.md) · Listar y buscar en el catálogo | HU-005, HU-006 · DEC-009, DEC-012 | CU-005 | TASK-006 | Pendiente |
 | 8 | [TASK-008](TASK-008.md) · Registrar préstamo | HU-007, RN-001, RN-002, RN-003, RN-004, RN-011, RN-012, RNF-001, RNF-007 | CU-006 | TASK-006 | Pendiente |

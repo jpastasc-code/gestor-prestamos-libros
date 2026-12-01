@@ -10,7 +10,7 @@
 | Depende de | TASK-002, TASK-003, TASK-004 |
 | Resultado esperado | `registrarLibro(id, titulo, autor)` y `editarLibro(id, nuevoTitulo, nuevoAutor)` según `technical-spec.md` sec. 5 y 6. |
 | Pruebas | TEST-001 a TEST-009, TEST-067, TEST-068 (`tests/test-plan.md`, sec. 8) |
-| Estado | Pendiente |
+| Estado | Implementada y verificada localmente. Revisión del equipo pendiente. |
 
 ## Archivos que puede crear o modificar
 
@@ -34,3 +34,7 @@ Ejemplares, listado, búsqueda; cualquier impresión en consola
 ## Supuestos
 
 [SUPUESTO] `CatalogoServicio` recibe en el constructor el `DatosBiblioteca` cargado y el `RepositorioBiblioteca`. La especificación técnica no dice cómo comparten los datos los dos servicios; se propone que ambos reciban la misma instancia.
+
+## Resultado de implementación
+
+`mvnw.cmd -B -ntp clean test` terminó con código 0. Casos ejecutados: TEST-001, TEST-002, TEST-003, TEST-004 (9 invocaciones), TEST-005, TEST-006, TEST-007, TEST-008, TEST-009, TEST-067, TEST-068. Regresión acumulada: 34 ejecuciones, 0 fallos, 0 errores, 0 omitidas. [Registro de Maven](../review/actividad-7/TASK-005.txt).
