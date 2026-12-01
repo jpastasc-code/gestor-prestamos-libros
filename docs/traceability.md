@@ -25,13 +25,13 @@
 | RN-010 | CU-003 | TASK-006 | TEST-011, TEST-013 | CatalogoServicio | Verificada por pruebas automatizadas |
 | RN-011 | CU-001, CU-002, CU-003, CU-006 | TASK-005, TASK-006, TASK-008 | TEST-004, TEST-005, TEST-015, TEST-039 | CatalogoServicio, PrestamoServicio | Verificada por pruebas automatizadas |
 | RN-012 | CU-003, CU-004, CU-005, CU-006 | TASK-002, TASK-006, TASK-008 | TEST-012, TEST-016, TEST-021, TEST-022, TEST-038, TEST-053 | Modalidad, CatalogoServicio, PrestamoServicio | Verificada por pruebas automatizadas |
-| PER-001 | Todos | TASK-012 | Revisión manual (`tests/test-plan.md` sec. 7) | App | Pendiente |
+| PER-001 | Todos | TASK-012 | Revisión manual (`tests/test-plan.md` sec. 7) | App | Verificada en el recorrido de la Actividad 8 |
 | RNF-001 | CU-009 y todos los que modifican datos | TASK-004 a TASK-009, TASK-012 | TEST-060, TEST-076, TEST-077 | RepositorioJson, servicios | Verificada por pruebas automatizadas |
 | RNF-002 | CU-009 | TASK-004, TASK-012 | TEST-059, TEST-078 | RepositorioJson | Verificada por pruebas automatizadas |
 | RNF-003 | CU-009 | TASK-004, TASK-012 | TEST-062 a TEST-066 | RepositorioJson, App | Verificada por pruebas automatizadas |
 | RNF-004 | Todos | TASK-003, TASK-011, TASK-012 | TEST-057, TEST-074, TEST-075 | MenuConsola, LectorEntrada | Verificada por pruebas automatizadas |
-| RNF-005 | CU-009 y todos | TASK-003, TASK-012 | TEST-054, TEST-079 a TEST-081 | MenuConsola | Pruebas automatizadas superadas. Legibilidad pendiente de revisión manual |
-| RNF-006 | CU-006, CU-008 | TASK-011, TASK-012 | TEST-055, TEST-056, TEST-058, TEST-061, TEST-079 | LectorEntrada | Verificada por pruebas automatizadas |
+| RNF-005 | CU-009 y todos | TASK-003, TASK-012 | TEST-054, TEST-079 a TEST-081 | MenuConsola | Pruebas y lectura del recorrido de la Actividad 8 completadas |
+| RNF-006 | CU-006, CU-008 | TASK-011, TASK-012 | TEST-055, TEST-056, TEST-058, TEST-061, TEST-079 | LectorEntrada | Casos del plan superados. Formato de año pendiente (H2) |
 | RNF-007 | Todos los que modifican datos | TASK-005, TASK-006, TASK-008, TASK-009 | TEST-067 a TEST-073 | servicios, RepositorioJson | Verificada por pruebas automatizadas |
 
 > Columnas CU (Act. 3), Tarea (Act. 5), Prueba (Act. 6) y Componente (Act. 4/7) se completan en cada fase.
@@ -39,3 +39,7 @@
 ## Evidencia de la Actividad 7
 
 Las 81 identificaciones TEST del plan se ejecutaron satisfactoriamente. PER-001 y el juicio de legibilidad de RNF-005 conservan la revisión manual prevista en la sección 7 del plan de pruebas. [Resultados por tarea](../review/act-7-implementacion.md).
+
+## Evidencia de la Actividad 8
+
+La revisión volvió a ejecutar los 81 casos del plan y contrastó PER-001 y RNF-005 con el recorrido del JAR. El hallazgo H2 especifica el borde de RNF-006 pendiente. [Informe, hallazgos y evidencia](../review/act-8-revision.md).

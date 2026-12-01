@@ -9,3 +9,4 @@
 | 28/11/2026 | 4 | Especificación técnica v1.0 | Juan Andrés Pastas | [x] Aprobado | DEC-001 resuelta; DEC-013 a DEC-017; pendiente instalar JDK 17 y Maven antes de la Act. 7 |
 | 30/11/2026 | 5 | Plan de tareas v1.1 (TASK-001 a TASK-012) | Juan Andrés Pastas | [x] Aprobado | Supuestos S1–S4 aprobados; hallazgos H1–H5 corregidos (IA-011) |
 | 30/11/2026 | 6 | Plan de pruebas v1.1 (TEST-001 a TEST-081) | Juan Andrés Pastas | [x] Aprobado | Supuestos S1–S4 aprobados; hallazgos A1–A4 corregidos (IA-012) |
+| 30/11/2026 | 8 | Revisión de la implementación y guía local | Codex (asistencia técnica) | Informe preparado. Aprobación del equipo pendiente | 81 IDs, 90 invocaciones. Integración pendiente en main. Hallazgo H2 en RNF-006. |

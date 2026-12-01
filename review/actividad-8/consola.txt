@@ -1,0 +1,612 @@
+Actividad 8 / ejecución del JAR en un directorio temporal
+Base probada: 9bc95b6b29ebfd2167f9fa3f31fc1747d5f2766c
+Fecha local del reloj: 2026-11-30
+SHA-256 del JAR: 19faa42ffb657d08a26618958d065796d600ed89f419f9e593e2f9f318bc3412
+Comando: java -Dfile.encoding=UTF-8 -jar <ruta absoluta del JAR>
+Entradas de consola controladas, datos ficticios. Se comprobaron persistencia entre procesos, reversión con JSON anterior intacto y archivo dañado intacto.
+
+=== 01 Arranque sin archivo y entradas inválidas ===
+Entrada: ["abc", "99", "", "5", "1", "8", "1", "8", "2", "0"]
+Salida del proceso: 0
+1. Registrar libro
+2. Editar libro
+3. Registrar ejemplar
+4. Dar de baja / cambiar modalidad de ejemplar
+5. Consultar catálogo
+6. Registrar préstamo
+7. Registrar devolución
+8. Consultar préstamos
+0. Salir
+Opción no válida.
+
+1. Registrar libro
+2. Editar libro
+3. Registrar ejemplar
+4. Dar de baja / cambiar modalidad de ejemplar
+5. Consultar catálogo
+6. Registrar préstamo
+7. Registrar devolución
+8. Consultar préstamos
+0. Salir
+Opción no válida.
+
+1. Registrar libro
+2. Editar libro
+3. Registrar ejemplar
+4. Dar de baja / cambiar modalidad de ejemplar
+5. Consultar catálogo
+6. Registrar préstamo
+7. Registrar devolución
+8. Consultar préstamos
+0. Salir
+Opción no válida.
+
+1. Registrar libro
+2. Editar libro
+3. Registrar ejemplar
+4. Dar de baja / cambiar modalidad de ejemplar
+5. Consultar catálogo
+6. Registrar préstamo
+7. Registrar devolución
+8. Consultar préstamos
+0. Salir
+1. Listar todo  2. Buscar
+El catálogo está vacío
+
+1. Registrar libro
+2. Editar libro
+3. Registrar ejemplar
+4. Dar de baja / cambiar modalidad de ejemplar
+5. Consultar catálogo
+6. Registrar préstamo
+7. Registrar devolución
+8. Consultar préstamos
+0. Salir
+1. Activos  2. Vencidos
+No hay préstamos activos
+
+1. Registrar libro
+2. Editar libro
+3. Registrar ejemplar
+4. Dar de baja / cambiar modalidad de ejemplar
+5. Consultar catálogo
+6. Registrar préstamo
+7. Registrar devolución
+8. Consultar préstamos
+0. Salir
+1. Activos  2. Vencidos
+No hay préstamos vencidos
+
+1. Registrar libro
+2. Editar libro
+3. Registrar ejemplar
+4. Dar de baja / cambiar modalidad de ejemplar
+5. Consultar catálogo
+6. Registrar préstamo
+7. Registrar devolución
+8. Consultar préstamos
+0. Salir
+
+=== 02 Alta, edición, ejemplares, catálogo y búsqueda ===
+Entrada: ["1", "L-01", "Árbol inicial", "Ana Núñez", "1", "L-01", "Duplicado", "Autor", "2", "L-01", "3", "Árbol revisado", "Eva Muñoz", "3", "L-01", "E-01", "9", "3", "L-01", "E-01", "1", "3", "L-01", "E-02", "2", "4", "E-02", "2", "4", "E-02", "1", "5", "1", "5", "2", "MUÑOZ", "5", "2", "sin coincidencia", "0"]
+Salida del proceso: 0
+1. Registrar libro
+2. Editar libro
+3. Registrar ejemplar
+4. Dar de baja / cambiar modalidad de ejemplar
+5. Consultar catálogo
+6. Registrar préstamo
+7. Registrar devolución
+8. Consultar préstamos
+0. Salir
+Identificador:
+Título:
+Autor:
+Libro registrado.
+
+1. Registrar libro
+2. Editar libro
+3. Registrar ejemplar
+4. Dar de baja / cambiar modalidad de ejemplar
+5. Consultar catálogo
+6. Registrar préstamo
+7. Registrar devolución
+8. Consultar préstamos
+0. Salir
+Identificador:
+Título:
+Autor:
+Identificador ya registrado: L-01
+
+1. Registrar libro
+2. Editar libro
+3. Registrar ejemplar
+4. Dar de baja / cambiar modalidad de ejemplar
+5. Consultar catálogo
+6. Registrar préstamo
+7. Registrar devolución
+8. Consultar préstamos
+0. Salir
+Identificador:
+Árbol inicial | Ana Núñez
+1. Título  2. Autor  3. Ambos
+Nuevo título:
+Nuevo autor:
+Libro editado.
+
+1. Registrar libro
+2. Editar libro
+3. Registrar ejemplar
+4. Dar de baja / cambiar modalidad de ejemplar
+5. Consultar catálogo
+6. Registrar préstamo
+7. Registrar devolución
+8. Consultar préstamos
+0. Salir
+Identificador del libro:
+Árbol revisado
+Código del ejemplar:
+1. Prestable  2. Solo consulta
+Modalidad no válida.
+
+1. Registrar libro
+2. Editar libro
+3. Registrar ejemplar
+4. Dar de baja / cambiar modalidad de ejemplar
+5. Consultar catálogo
+6. Registrar préstamo
+7. Registrar devolución
+8. Consultar préstamos
+0. Salir
+Identificador del libro:
+Árbol revisado
+Código del ejemplar:
+1. Prestable  2. Solo consulta
+Ejemplar registrado.
+
+1. Registrar libro
+2. Editar libro
+3. Registrar ejemplar
+4. Dar de baja / cambiar modalidad de ejemplar
+5. Consultar catálogo
+6. Registrar préstamo
+7. Registrar devolución
+8. Consultar préstamos
+0. Salir
+Identificador del libro:
+Árbol revisado
+Código del ejemplar:
+1. Prestable  2. Solo consulta
+Ejemplar registrado.
+
+1. Registrar libro
+2. Editar libro
+3. Registrar ejemplar
+4. Dar de baja / cambiar modalidad de ejemplar
+5. Consultar catálogo
+6. Registrar préstamo
+7. Registrar devolución
+8. Consultar préstamos
+0. Salir
+Código del ejemplar:
+Árbol revisado | Disponible | Solo consulta
+1. Dar de baja  2. Cambiar modalidad
+Modalidad cambiada.
+
+1. Registrar libro
+2. Editar libro
+3. Registrar ejemplar
+4. Dar de baja / cambiar modalidad de ejemplar
+5. Consultar catálogo
+6. Registrar préstamo
+7. Registrar devolución
+8. Consultar préstamos
+0. Salir
+Código del ejemplar:
+Árbol revisado | Disponible | Prestable
+1. Dar de baja  2. Cambiar modalidad
+Ejemplar dado de baja.
+
+1. Registrar libro
+2. Editar libro
+3. Registrar ejemplar
+4. Dar de baja / cambiar modalidad de ejemplar
+5. Consultar catálogo
+6. Registrar préstamo
+7. Registrar devolución
+8. Consultar préstamos
+0. Salir
+1. Listar todo  2. Buscar
+L-01 | Árbol revisado | Eva Muñoz | Disponibles para préstamo: 1
+  E-01 | Disponible | Prestable
+  E-02 | Dado de baja | Prestable
+
+1. Registrar libro
+2. Editar libro
+3. Registrar ejemplar
+4. Dar de baja / cambiar modalidad de ejemplar
+5. Consultar catálogo
+6. Registrar préstamo
+7. Registrar devolución
+8. Consultar préstamos
+0. Salir
+1. Listar todo  2. Buscar
+Texto de búsqueda:
+L-01 | Árbol revisado | Eva Muñoz | Disponibles para préstamo: 1
+  E-01 | Disponible | Prestable
+  E-02 | Dado de baja | Prestable
+
+1. Registrar libro
+2. Editar libro
+3. Registrar ejemplar
+4. Dar de baja / cambiar modalidad de ejemplar
+5. Consultar catálogo
+6. Registrar préstamo
+7. Registrar devolución
+8. Consultar préstamos
+0. Salir
+1. Listar todo  2. Buscar
+Texto de búsqueda:
+Sin resultados
+
+1. Registrar libro
+2. Editar libro
+3. Registrar ejemplar
+4. Dar de baja / cambiar modalidad de ejemplar
+5. Consultar catálogo
+6. Registrar préstamo
+7. Registrar devolución
+8. Consultar préstamos
+0. Salir
+
+=== 03 Préstamo, fechas, segundo préstamo rechazado y consulta ===
+Entrada: ["6", "E-01", "20230001", "Estudiante de prueba", "2026-12-08", "6", "E-01", "20230001", "Estudiante de prueba", "30/11/2026", "6", "E-01", "6", "E-02", "4", "E-01", "8", "1", "8", "2", "0"]
+Salida del proceso: 0
+1. Registrar libro
+2. Editar libro
+3. Registrar ejemplar
+4. Dar de baja / cambiar modalidad de ejemplar
+5. Consultar catálogo
+6. Registrar préstamo
+7. Registrar devolución
+8. Consultar préstamos
+0. Salir
+Código del ejemplar:
+Árbol revisado
+Código del estudiante:
+Nombre del estudiante:
+Fecha prevista (DD/MM/AAAA):
+Fecha inválida. Use DD/MM/AAAA.
+
+1. Registrar libro
+2. Editar libro
+3. Registrar ejemplar
+4. Dar de baja / cambiar modalidad de ejemplar
+5. Consultar catálogo
+6. Registrar préstamo
+7. Registrar devolución
+8. Consultar préstamos
+0. Salir
+Código del ejemplar:
+Árbol revisado
+Código del estudiante:
+Nombre del estudiante:
+Fecha prevista (DD/MM/AAAA):
+Préstamo registrado.
+
+1. Registrar libro
+2. Editar libro
+3. Registrar ejemplar
+4. Dar de baja / cambiar modalidad de ejemplar
+5. Consultar catálogo
+6. Registrar préstamo
+7. Registrar devolución
+8. Consultar préstamos
+0. Salir
+Código del ejemplar:
+El ejemplar ya está prestado.
+
+1. Registrar libro
+2. Editar libro
+3. Registrar ejemplar
+4. Dar de baja / cambiar modalidad de ejemplar
+5. Consultar catálogo
+6. Registrar préstamo
+7. Registrar devolución
+8. Consultar préstamos
+0. Salir
+Código del ejemplar:
+El ejemplar está dado de baja.
+
+1. Registrar libro
+2. Editar libro
+3. Registrar ejemplar
+4. Dar de baja / cambiar modalidad de ejemplar
+5. Consultar catálogo
+6. Registrar préstamo
+7. Registrar devolución
+8. Consultar préstamos
+0. Salir
+Código del ejemplar:
+Árbol revisado | Prestado | Prestable
+El ejemplar tiene un préstamo activo.
+
+1. Registrar libro
+2. Editar libro
+3. Registrar ejemplar
+4. Dar de baja / cambiar modalidad de ejemplar
+5. Consultar catálogo
+6. Registrar préstamo
+7. Registrar devolución
+8. Consultar préstamos
+0. Salir
+1. Activos  2. Vencidos
+E-01 | Árbol revisado | 20230001 | Estudiante de prueba | 30/11/2026 | 30/11/2026
+
+1. Registrar libro
+2. Editar libro
+3. Registrar ejemplar
+4. Dar de baja / cambiar modalidad de ejemplar
+5. Consultar catálogo
+6. Registrar préstamo
+7. Registrar devolución
+8. Consultar préstamos
+0. Salir
+1. Activos  2. Vencidos
+No hay préstamos vencidos
+
+1. Registrar libro
+2. Editar libro
+3. Registrar ejemplar
+4. Dar de baja / cambiar modalidad de ejemplar
+5. Consultar catálogo
+6. Registrar préstamo
+7. Registrar devolución
+8. Consultar préstamos
+0. Salir
+
+=== 04 Reinicio, devolución y rechazo de segunda devolución ===
+Entrada: ["8", "1", "7", "E-01", "7", "E-01", "5", "1", "0"]
+Salida del proceso: 0
+1. Registrar libro
+2. Editar libro
+3. Registrar ejemplar
+4. Dar de baja / cambiar modalidad de ejemplar
+5. Consultar catálogo
+6. Registrar préstamo
+7. Registrar devolución
+8. Consultar préstamos
+0. Salir
+1. Activos  2. Vencidos
+E-01 | Árbol revisado | 20230001 | Estudiante de prueba | 30/11/2026 | 30/11/2026
+
+1. Registrar libro
+2. Editar libro
+3. Registrar ejemplar
+4. Dar de baja / cambiar modalidad de ejemplar
+5. Consultar catálogo
+6. Registrar préstamo
+7. Registrar devolución
+8. Consultar préstamos
+0. Salir
+Código del ejemplar:
+E-01 | Árbol revisado | 20230001 | Estudiante de prueba | 30/11/2026 | 30/11/2026
+Devolución registrada.
+
+1. Registrar libro
+2. Editar libro
+3. Registrar ejemplar
+4. Dar de baja / cambiar modalidad de ejemplar
+5. Consultar catálogo
+6. Registrar préstamo
+7. Registrar devolución
+8. Consultar préstamos
+0. Salir
+Código del ejemplar:
+El ejemplar no tiene un préstamo activo.
+
+1. Registrar libro
+2. Editar libro
+3. Registrar ejemplar
+4. Dar de baja / cambiar modalidad de ejemplar
+5. Consultar catálogo
+6. Registrar préstamo
+7. Registrar devolución
+8. Consultar préstamos
+0. Salir
+1. Listar todo  2. Buscar
+L-01 | Árbol revisado | Eva Muñoz | Disponibles para préstamo: 1
+  E-01 | Disponible | Prestable
+  E-02 | Dado de baja | Prestable
+
+1. Registrar libro
+2. Editar libro
+3. Registrar ejemplar
+4. Dar de baja / cambiar modalidad de ejemplar
+5. Consultar catálogo
+6. Registrar préstamo
+7. Registrar devolución
+8. Consultar préstamos
+0. Salir
+
+=== 05 Segundo reinicio y datos de la devolución conservados ===
+Entrada: ["8", "1", "5", "1", "0"]
+Salida del proceso: 0
+1. Registrar libro
+2. Editar libro
+3. Registrar ejemplar
+4. Dar de baja / cambiar modalidad de ejemplar
+5. Consultar catálogo
+6. Registrar préstamo
+7. Registrar devolución
+8. Consultar préstamos
+0. Salir
+1. Activos  2. Vencidos
+No hay préstamos activos
+
+1. Registrar libro
+2. Editar libro
+3. Registrar ejemplar
+4. Dar de baja / cambiar modalidad de ejemplar
+5. Consultar catálogo
+6. Registrar préstamo
+7. Registrar devolución
+8. Consultar préstamos
+0. Salir
+1. Listar todo  2. Buscar
+L-01 | Árbol revisado | Eva Muñoz | Disponibles para préstamo: 1
+  E-01 | Disponible | Prestable
+  E-02 | Dado de baja | Prestable
+
+1. Registrar libro
+2. Editar libro
+3. Registrar ejemplar
+4. Dar de baja / cambiar modalidad de ejemplar
+5. Consultar catálogo
+6. Registrar préstamo
+7. Registrar devolución
+8. Consultar préstamos
+0. Salir
+
+=== 06 Fallo de guardado y reversión visible ===
+Entrada: ["1", "L-02", "Operación cancelada", "Autor", "5", "1", "0"]
+Salida del proceso: 0
+1. Registrar libro
+2. Editar libro
+3. Registrar ejemplar
+4. Dar de baja / cambiar modalidad de ejemplar
+5. Consultar catálogo
+6. Registrar préstamo
+7. Registrar devolución
+8. Consultar préstamos
+0. Salir
+Identificador:
+Título:
+Autor:
+No se pudo guardar. La operación fue cancelada.
+
+1. Registrar libro
+2. Editar libro
+3. Registrar ejemplar
+4. Dar de baja / cambiar modalidad de ejemplar
+5. Consultar catálogo
+6. Registrar préstamo
+7. Registrar devolución
+8. Consultar préstamos
+0. Salir
+1. Listar todo  2. Buscar
+L-01 | Árbol revisado | Eva Muñoz | Disponibles para préstamo: 1
+  E-01 | Disponible | Prestable
+  E-02 | Dado de baja | Prestable
+
+1. Registrar libro
+2. Editar libro
+3. Registrar ejemplar
+4. Dar de baja / cambiar modalidad de ejemplar
+5. Consultar catálogo
+6. Registrar préstamo
+7. Registrar devolución
+8. Consultar préstamos
+0. Salir
+
+=== 07 Consulta de vencido verificable ===
+Entrada: ["8", "2", "0"]
+Salida del proceso: 0
+1. Registrar libro
+2. Editar libro
+3. Registrar ejemplar
+4. Dar de baja / cambiar modalidad de ejemplar
+5. Consultar catálogo
+6. Registrar préstamo
+7. Registrar devolución
+8. Consultar préstamos
+0. Salir
+1. Activos  2. Vencidos
+E-01 | Árbol revisado | 20230002 | Estudiante vencido | 27/11/2026 | 29/11/2026
+
+1. Registrar libro
+2. Editar libro
+3. Registrar ejemplar
+4. Dar de baja / cambiar modalidad de ejemplar
+5. Consultar catálogo
+6. Registrar préstamo
+7. Registrar devolución
+8. Consultar préstamos
+0. Salir
+
+=== 08 Archivo dañado ===
+Entrada: ["0"]
+Salida del proceso: 1
+No se pudo cargar el archivo de datos; está dañado o no se puede leer.
+
+=== H2 Formato con año ampliado ===
+Comando: java -jar <ruta absoluta del JAR>
+Entrada: ["1", "LIB", "Libro de prueba", "Autor", "3", "LIB", "EJ", "1", "6", "EJ", "123", "Estudiante", "01/01/+10000", "8", "1", "0"]
+Salida del proceso: 0
+Fecha persistida: +10000-01-01
+1. Registrar libro
+2. Editar libro
+3. Registrar ejemplar
+4. Dar de baja / cambiar modalidad de ejemplar
+5. Consultar catálogo
+6. Registrar préstamo
+7. Registrar devolución
+8. Consultar préstamos
+0. Salir
+Identificador:
+Título:
+Autor:
+Libro registrado.
+
+1. Registrar libro
+2. Editar libro
+3. Registrar ejemplar
+4. Dar de baja / cambiar modalidad de ejemplar
+5. Consultar catálogo
+6. Registrar préstamo
+7. Registrar devolución
+8. Consultar préstamos
+0. Salir
+Identificador del libro:
+Libro de prueba
+Código del ejemplar:
+1. Prestable  2. Solo consulta
+Ejemplar registrado.
+
+1. Registrar libro
+2. Editar libro
+3. Registrar ejemplar
+4. Dar de baja / cambiar modalidad de ejemplar
+5. Consultar catálogo
+6. Registrar préstamo
+7. Registrar devolución
+8. Consultar préstamos
+0. Salir
+Código del ejemplar:
+Libro de prueba
+Código del estudiante:
+Nombre del estudiante:
+Fecha prevista (DD/MM/AAAA):
+Préstamo registrado.
+
+1. Registrar libro
+2. Editar libro
+3. Registrar ejemplar
+4. Dar de baja / cambiar modalidad de ejemplar
+5. Consultar catálogo
+6. Registrar préstamo
+7. Registrar devolución
+8. Consultar préstamos
+0. Salir
+1. Activos  2. Vencidos
+EJ | Libro de prueba | 123 | Estudiante | 30/11/2026 | 01/01/+10000
+
+1. Registrar libro
+2. Editar libro
+3. Registrar ejemplar
+4. Dar de baja / cambiar modalidad de ejemplar
+5. Consultar catálogo
+6. Registrar préstamo
+7. Registrar devolución
+8. Consultar préstamos
+0. Salir

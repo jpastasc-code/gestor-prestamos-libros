@@ -15,8 +15,8 @@ Prompts del libro (Iroko, 2026) usados en el taller. Se copian tal cual y se rel
 | — | Technical design (redactado por el equipo; la sec. 3.4 no trae prompt) | 4 | Usado |
 | 3.2 | Turn a spec into tasks | 5 | Usado |
 | — | Test planning (redactado por el equipo; la sec. 3.6 no trae prompt) | 6 | Usado |
-| 3.3 | Implement one controlled task | 7 | Pendiente |
-| 3.4 | Stage gate review | 8 | Pendiente |
+| 3.3 | Implement one controlled task | 7 | Usado (IA-013) |
+| 3.4 | Stage gate review | 8 | Adaptado y aplicado según el enunciado |
 
 ---
 
@@ -109,3 +109,15 @@ Ver texto completo en `review/act-4-diseno.md`, sección 2.
 
 ## Prompt de la Actividad 6 — Test planning (propio)
 Ver texto completo en `review/act-6-pruebas.md`, sección 2.
+
+## Actividad 8 · Stage gate review
+
+Adaptación del Prompt 3.4 a partir del enunciado del taller (p. 4). El texto original del libro no estaba disponible para cotejo.
+
+```
+Revisa la versión integrada del gestor de préstamos. Usa la intención, los requisitos v1.3,
+la especificación de producto, el diseño técnico, los planes de tareas y de pruebas, el código
+y la evidencia de ejecución. Contrasta requisitos, diseño y alcance con los resultados reales.
+Comprueba el estado de Git y qué código llegó a main. Identifica discrepancias, riesgos y
+comprobaciones pendientes. Entrega un informe breve y una guía reproducible de ejecución local.
+```
