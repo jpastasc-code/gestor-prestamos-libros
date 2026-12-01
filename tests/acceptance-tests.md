@@ -107,3 +107,12 @@ Una o más pruebas por criterio de aceptación. Se automatizan con JUnit sobre l
 | TEST-047 | HU-010-CA2, RN-005 | TASK-010 | F1 | `listarVencidos()` | No incluye E-005, que vence hoy |
 | TEST-048 | HU-010-CA3, RN-005 | TASK-010 | F1 | `listarVencidos()` | No incluye el préstamo de E-001, devuelto tarde el 15/11/2026 |
 | TEST-049 | HU-010-CA4 | TASK-010 | F1 con el préstamo de E-002 ya devuelto y E-002 *Disponible* (queda activo solo E-005, que vence hoy) | `listarVencidos()` | Lista vacía |
+
+## Límite por estudiante (Actividad 9)
+
+| ID | Requisito | Tarea | Condiciones iniciales y acción | Resultado esperado |
+|---|---|---|---|---|
+| TEST-082 | HU-007-CA10, RN-013 | TASK-013 | Dos préstamos activos y uno devuelto del mismo estudiante. Registrar otro | Se guarda el tercer activo y el ejemplar queda prestado |
+| TEST-083 | HU-007-CA10, RN-013 | TASK-013 | Tres activos, uno vencido. Intentar otro con espacios alrededor del mismo código y un nombre distinto | Rechaza con mensaje de límite. No guarda, no añade historial y el ejemplar sigue disponible |
+| TEST-084 | RN-013 | TASK-013 | Un estudiante tiene tres activos. Otro estudiante con el mismo nombre y otro código pide un préstamo | Se registra el préstamo del segundo estudiante |
+| TEST-085 | RN-013 | TASK-013 | Tres activos del mismo estudiante. Registrar una devolución y solicitar otro préstamo | Se libera un cupo y se registra el nuevo préstamo |

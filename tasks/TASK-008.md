@@ -28,7 +28,7 @@ Cualquier otro archivo queda fuera de esta tarea (AGENT.md, regla 3).
 
 ## Fuera de esta tarea
 
-Validación del formato DD/MM/AAAA (es de `LectorEntrada`, TASK-011); límite de préstamos por estudiante (no es requisito)
+Validación del formato DD/MM/AAAA (es de `LectorEntrada`, TASK-011); límite de préstamos por estudiante (fuera del alcance de la Actividad 7, incorporado después en [TASK-013](TASK-013.md))
 
 ## Supuestos
 

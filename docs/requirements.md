@@ -1,7 +1,7 @@
 # Especificación de requisitos
 
 > Actividad 2 · Prompt 3.1 (Iroko, 2026, cap. 3, sec. 3.2). Entrada: `docs/intent.md` v1.1. Proceso y revisión: `review/act-2-requisitos.md`.
-> **Versión:** 1.3 · **Estado:** [x] Aprobado por el equipo (v1.2 y v1.3: 28/11/2026)
+> **Versión:** 1.4 · **Estado:** evolución de la Actividad 9, pendiente de revisión del equipo. La versión 1.3 se aprobó el 28/11/2026.
 
 **Definiciones** (de `intent.md`): *Ejemplar* = copia física de un libro; es lo que se presta. *Préstamo activo* = préstamo cuyo ejemplar no ha sido devuelto. *Préstamo vencido* = préstamo activo cuya fecha prevista de devolución es anterior a la fecha actual. *Modalidad* = indica si un ejemplar es *Prestable* o de *Solo consulta* (en sala); es independiente de su estado.
 
@@ -77,7 +77,7 @@ Como bibliotecario, quiero buscar libros por título o autor, para encontrar rá
 Como bibliotecario, quiero registrar el préstamo de un ejemplar a un estudiante, para saber quién lo tiene y cuándo debe devolverlo.
 | CA | Criterio de aceptación |
 |---|---|
-| HU-007-CA1 | Dado un ejemplar *Disponible*, código y nombre del estudiante no vacíos y una fecha prevista igual o posterior a hoy, cuando registro el préstamo, entonces queda activo con fecha de préstamo = hoy y el ejemplar pasa a *Prestado* |
+| HU-007-CA1 | Dado un ejemplar *Disponible*, código y nombre del estudiante no vacíos, menos de tres préstamos activos y una fecha prevista igual o posterior a hoy, cuando registro el préstamo, entonces queda activo con fecha de préstamo = hoy y el ejemplar pasa a *Prestado* |
 | HU-007-CA2 | Dado un ejemplar *Prestado*, cuando intento prestarlo, entonces se rechaza indicando que ya está prestado (RN-001) |
 | HU-007-CA3 | Dado un ejemplar *Dado de baja*, cuando intento prestarlo, entonces se rechaza |
 | HU-007-CA4 | Dado un código de ejemplar que no existe, cuando intento prestarlo, entonces se muestra un mensaje de ejemplar no encontrado |
@@ -86,6 +86,7 @@ Como bibliotecario, quiero registrar el préstamo de un ejemplar a un estudiante
 | HU-007-CA9 | Dado un ejemplar de *Solo consulta*, cuando intento prestarlo, entonces se rechaza indicando que es de consulta en sala (RN-002) |
 | HU-007-CA6 | Dada una fecha con formato inválido, cuando intento registrar el préstamo, entonces se rechaza indicando el formato esperado (RNF-006) |
 | HU-007-CA7 | Dado el código o el nombre del estudiante vacío, cuando intento registrar el préstamo, entonces se rechaza |
+| HU-007-CA10 | Si el estudiante tiene dos préstamos activos puede obtener un tercero. Si tiene tres o más, se rechaza otro préstamo con un mensaje en español. El ejemplar y el historial conservan su estado (RN-013) |
 
 **HU-008 · Registrar devolución**
 Como bibliotecario, quiero registrar la devolución de un ejemplar, para que vuelva a estar disponible.
@@ -128,6 +129,7 @@ Como bibliotecario, quiero ver los préstamos vencidos, para contactar a los est
 | RN-010 | Todo ejemplar pertenece a exactamente un libro registrado |
 | RN-011 | Identificador, título, autor, código de ejemplar, modalidad, código y nombre del estudiante son obligatorios: no pueden estar vacíos ni contener solo espacios |
 | RN-012 | Todo ejemplar tiene una modalidad, *Prestable* o *Solo consulta*, que se asigna al registrarlo. Solo se puede cambiar cuando el ejemplar está *Disponible* |
+| RN-013 | Un estudiante puede tener como máximo tres préstamos activos simultáneos. Se identifica por su código. Cuentan los préstamos sin devolución, incluidos los vencidos. Un préstamo deja de contar al registrarse su devolución |
 
 ## 3. Permisos
 | ID | Permiso |
@@ -163,7 +165,7 @@ Como bibliotecario, quiero ver los préstamos vencidos, para contactar a los est
 | CAP-1 Libros | HU-001, HU-002, HU-005, HU-006 |
 | CAP-2 Ejemplares | HU-003, HU-004, HU-011, RN-012 |
 | CAP-3 Estado de ejemplares | HU-005, HU-006, RN-009 |
-| CAP-4 Préstamo | HU-007, RN-001 a RN-004, RN-012 |
+| CAP-4 Préstamo | HU-007, RN-001 a RN-004, RN-012, RN-013 |
 | CAP-5 Devolución | HU-008 |
 | CAP-6 Activos y vencidos | HU-009, HU-010, RN-005 |
 | CAP-7 Persistencia | RNF-001 a RNF-003, RNF-007 |
@@ -183,3 +185,4 @@ Como bibliotecario, quiero ver los préstamos vencidos, para contactar a los est
 | 1.1 | 28/11/2026 | RN-004: la fecha prevista puede ser igual a la del préstamo (préstamos por el día). Ajuste en HU-007-CA1 y CA5; nuevo HU-007-CA8 (IA-004) |
 | 1.2 | 28/11/2026 | Nueva modalidad de ejemplar *Prestable* / *Solo consulta*: HU-003-CA1 y CA5, HU-005-CA1, HU-007-CA9, nueva HU-011, RN-002, RN-011 y nueva RN-012 (DEC-010) |
 | 1.3 | 28/11/2026 | Vacíos detectados en la Act. 3: nuevo RNF-007 (fallo de guardado, DEC-011); orden de listados en HU-005-CA1 y HU-009-CA1 (DEC-012) (IA-006) |
+| 1.4 | 30/11/2026 | Actividad 9: límite de tres préstamos activos por estudiante (RN-013, HU-007-CA10 y DEC-018) |

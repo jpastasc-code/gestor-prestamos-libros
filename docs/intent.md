@@ -1,7 +1,7 @@
 # Engineering Intent Document
 
 > Actividad 1 · Prompts 2.1–2.4 (Iroko, 2026, cap. 2). Proceso y revisión: `review/act-1-intencion.md`.
-> **Versión:** 1.2 · **Estado:** [x] Aprobado por el equipo (v1.0: 26/11/2026; v1.2: 28/11/2026)
+> **Versión:** 1.3 · **Estado:** CAP-4 actualizado para la Actividad 9, pendiente de revisión del equipo. La versión 1.2 se aprobó el 28/11/2026.
 
 ## 1. Nombre del proyecto
 **Gestor de préstamos de libros**
@@ -30,7 +30,7 @@ El sistema debe **mantener el estado de cada ejemplar y de cada préstamo** y mo
 | CAP-1 | Registrar libros (identificador, título, autor), editar su título y autor, listar el catálogo y buscar por título o autor |
 | CAP-2 | Registrar los ejemplares de un libro, cada uno con su código y su modalidad (prestable o solo consulta en sala), cambiar la modalidad y dar de baja ejemplares que no estén prestados |
 | CAP-3 | Consultar el estado de los ejemplares (disponible / prestado / dado de baja) |
-| CAP-4 | Registrar el préstamo de un ejemplar disponible y prestable a un estudiante (código y nombre), con la fecha prevista de devolución que ingresa el bibliotecario |
+| CAP-4 | Registrar el préstamo de un ejemplar disponible y prestable a un estudiante (código y nombre), con la fecha prevista de devolución que ingresa el bibliotecario, con un máximo de tres préstamos activos por estudiante |
 | CAP-5 | Registrar la devolución de un ejemplar prestado |
 | CAP-6 | Consultar los préstamos activos y los vencidos |
 | CAP-7 | Conservar los datos entre ejecuciones (archivo local) |
@@ -89,3 +89,4 @@ El sistema debe **mantener el estado de cada ejemplar y de cada préstamo** y mo
 | 1.0 | 26/11/2026 | Versión inicial (Actividad 1) |
 | 1.1 | 28/11/2026 | CAP-1 incluye edición y búsqueda; CAP-2 incluye baja de ejemplares; CAP-3 incluye estado "dado de baja"; preguntas abiertas resueltas |
 | 1.2 | 28/11/2026 | CAP-2 y CAP-4: modalidad prestable / solo consulta por ejemplar (DEC-010) |
+| 1.3 | 30/11/2026 | CAP-4 incorpora el límite de tres préstamos activos por estudiante solicitado en la Actividad 9 |

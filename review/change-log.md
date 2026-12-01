@@ -12,3 +12,4 @@
 | 2026-11-30 | Juan Andrés Pastas | Plan de pruebas v1.1: revisión del equipo (A1 a A4) sobre el plan v1.0 del compañero; criterio `App.ejecutar` en TASK-012 | tests/test-plan.md, tests/acceptance-tests.md, tests/failure-tests.md, tests/integration-tests.md, tasks/TASK-012.md, review/act-6-pruebas.md, review/registro-ia.md |
 | 2026-11-30 | Codex | Implementación incremental de la Actividad 7 y verificación local con JDK 17 y Maven Wrapper | Código, pruebas, tareas y trazabilidad de la Actividad 7 |
 | 2026-11-30 | Codex | Actividad 8: integración en rama de revisión, regresión Maven, recorrido del JAR y hallazgos | review/act-8-revision.md, ops/guia-ejecucion.md, docs/traceability.md |
+| 2026-11-30 | Codex | Actividad 9: RN-013 limita los préstamos activos por estudiante. Pruebas dirigidas, regresión y recorrido local | Requisitos, diseño, TASK-013, TEST-082 a TEST-087, código y notas de mantenimiento |

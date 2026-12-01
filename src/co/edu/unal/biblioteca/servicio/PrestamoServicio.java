@@ -7,6 +7,8 @@ import java.time.LocalDate;
 import java.util.*;
 
 public class PrestamoServicio {
+  private static final int MAX_PRESTAMOS_ACTIVOS = 3;
+
   private final DatosBiblioteca datos;
   private final RepositorioBiblioteca repo;
   private final Reloj reloj;
@@ -46,6 +48,14 @@ public class PrestamoServicio {
     if (fechaPrevista == null || fechaPrevista.isBefore(hoy))
       throw new DatoInvalidoException(
           "La fecha prevista no puede ser anterior a hoy ni estar vacía.");
+    long activosDelEstudiante =
+        datos.getPrestamos().stream()
+            .filter(Prestamo::estaActivo)
+            .filter(prestamo -> c.equals(prestamo.getCodigoEstudiante().trim()))
+            .count();
+    if (activosDelEstudiante >= MAX_PRESTAMOS_ACTIVOS) {
+      throw new ReglaNegocioException("El estudiante alcanzó el límite de tres préstamos activos.");
+    }
     Prestamo p = new Prestamo(e.getCodigo(), c, n, hoy, fechaPrevista, null);
     datos.getPrestamos().add(p);
     e.setEstado(EstadoEjemplar.PRESTADO);
