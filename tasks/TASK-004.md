@@ -10,7 +10,7 @@
 | Depende de | TASK-002, TASK-003 |
 | Resultado esperado | Un repositorio que escribe el JSON en UTF-8 con fechas ISO, de forma atómica (`.tmp` + `Files.move` con `ATOMIC_MOVE`), y que al cargar verifica la invariante de DEC-016. |
 | Pruebas | TEST-059 a TEST-065, TEST-073 (`tests/test-plan.md`, sec. 8) |
-| Estado | Pendiente |
+| Estado | Implementada y verificada localmente. Revisión del equipo pendiente. |
 
 ## Archivos que puede crear o modificar
 
@@ -34,3 +34,7 @@ Reglas de negocio; creación de la carpeta `datos/` fuera de `guardar()`; copias
 ## Supuestos
 
 [SUPUESTO] La ruta del archivo se pasa al constructor para que las pruebas usen una carpeta temporal. `App` usará `datos/biblioteca.json` (TASK-012).
+
+## Resultado de implementación
+
+`mvnw.cmd -B -ntp clean test` terminó con código 0. Casos ejecutados: TEST-059, TEST-060, TEST-061, TEST-062, TEST-063, TEST-064, TEST-065, TEST-073. Regresión acumulada: 15 ejecuciones, 0 fallos, 0 errores, 0 omitidas. [Registro de Maven](../review/actividad-7/TASK-004.txt).

@@ -10,7 +10,7 @@
 | Depende de | TASK-007, TASK-010, TASK-011 |
 | Resultado esperado | Una aplicación que se usa de principio a fin por consola: opciones 0 a 8, mensajes en español y errores que no la cierran. |
 | Pruebas | TEST-066, TEST-074, TEST-075, TEST-078 a TEST-081 (`tests/test-plan.md`, sec. 8) |
-| Estado | Pendiente |
+| Estado | Implementada y verificada localmente. Revisión del equipo pendiente. |
 
 ## Archivos que puede crear o modificar
 
@@ -31,3 +31,9 @@ Cualquier otro archivo queda fuera de esta tarea (AGENT.md, regla 3).
 ## Fuera de esta tarea
 
 Colores, limpieza de pantalla, autenticación, opciones que no están en el menú aprobado
+
+## Resultado de implementación
+
+`mvnw.cmd -B -ntp clean test` terminó con código 0. Casos ejecutados: TEST-066, TEST-074, TEST-075, TEST-078, TEST-079, TEST-080, TEST-081. Regresión acumulada: 90 ejecuciones, 0 fallos, 0 errores, 0 omitidas. [Registro de Maven](../review/actividad-7/TASK-012.txt).
+
+El JAR incluye Gson y el punto de entrada. Tres ejecuciones con salida 0 en un directorio temporal: alta de libro, ejemplar y préstamo; recarga, consulta y devolución; nueva recarga con ejemplar disponible y sin préstamos activos.

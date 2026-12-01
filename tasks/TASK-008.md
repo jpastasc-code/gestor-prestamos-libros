@@ -10,7 +10,7 @@
 | Depende de | TASK-006 |
 | Resultado esperado | `verificarPrestable(codigo)` y `registrarPrestamo(codigo, codEst, nombreEst, fechaPrevista)` según `technical-spec.md` sec. 5 y 6. |
 | Pruebas | TEST-032 a TEST-039, TEST-071, TEST-076 (`tests/test-plan.md`, sec. 8) |
-| Estado | Pendiente |
+| Estado | Implementada y verificada localmente. Revisión del equipo pendiente. |
 
 ## Archivos que puede crear o modificar
 
@@ -33,3 +33,7 @@ Validación del formato DD/MM/AAAA (es de `LectorEntrada`, TASK-011); límite de
 ## Supuestos
 
 [SUPUESTO] `PrestamoServicio` recibe en el constructor el mismo `DatosBiblioteca`, el `RepositorioBiblioteca`, un `Reloj` y el `CatalogoServicio`. Para buscar el ejemplar usa `CatalogoServicio.buscarEjemplar` (creado en TASK-006).
+
+## Resultado de implementación
+
+`mvnw.cmd -B -ntp clean test` terminó con código 0. Casos ejecutados: TEST-032, TEST-033, TEST-034, TEST-035, TEST-036, TEST-037, TEST-038, TEST-039, TEST-071, TEST-076. Regresión acumulada: 67 ejecuciones, 0 fallos, 0 errores, 0 omitidas. [Registro de Maven](../review/actividad-7/TASK-008.txt).
