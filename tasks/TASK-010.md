@@ -10,7 +10,7 @@
 | Depende de | TASK-009 |
 | Resultado esperado | Dos listas ordenadas por fecha prevista ascendente; la de vencidos filtra con `estaVencido(reloj.hoy())`. |
 | Pruebas | TEST-044 a TEST-049 (`tests/test-plan.md`, sec. 8) |
-| Estado | Pendiente |
+| Estado | Implementada y verificada localmente. Revisión del equipo pendiente. |
 
 ## Archivos que puede crear o modificar
 
@@ -27,3 +27,7 @@ Cualquier otro archivo queda fuera de esta tarea (AGENT.md, regla 3).
 ## Fuera de esta tarea
 
 Formato de impresión; consultas por estudiante
+
+## Resultado de implementación
+
+`mvnw.cmd -B -ntp clean test` terminó con código 0. Casos ejecutados: TEST-044, TEST-045, TEST-046, TEST-047, TEST-048, TEST-049. Regresión acumulada: 79 ejecuciones, 0 fallos, 0 errores, 0 omitidas. [Registro de Maven](../review/actividad-7/TASK-010.txt).

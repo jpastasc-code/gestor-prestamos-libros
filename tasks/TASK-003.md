@@ -10,7 +10,7 @@
 | Depende de | TASK-001 |
 | Resultado esperado | Cuatro excepciones *unchecked* que heredan de `BibliotecaException` y guardan el mensaje para el usuario; `Reloj` con `LocalDate hoy()` y `RelojSistema` que devuelve `LocalDate.now()`. |
 | Pruebas | TEST-054 (`tests/test-plan.md`, sec. 8) |
-| Estado | Pendiente |
+| Estado | Implementada y verificada localmente. Revisión del equipo pendiente. |
 
 ## Archivos que puede crear o modificar
 
@@ -28,3 +28,7 @@ Cualquier otro archivo queda fuera de esta tarea (AGENT.md, regla 3).
 ## Fuera de esta tarea
 
 Mensajes concretos de cada error (los define la tarea que lanza la excepción)
+
+## Resultado de implementación
+
+`mvnw.cmd -B -ntp clean test` terminó con código 0. Casos ejecutados: TEST-054. Regresión acumulada: 7 ejecuciones, 0 fallos, 0 errores, 0 omitidas. [Registro de Maven](../review/actividad-7/TASK-003.txt).

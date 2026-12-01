@@ -30,12 +30,14 @@ Aplicación de consola en **Java** para administrar el catálogo de una bibliote
 | 4 | Diseño técnico | Completada |
 | 5 | Tareas | Completada |
 | 6 | Pruebas | Completada |
-| 7 | Implementación | Pendiente |
+| 7 | Implementación | Verificada localmente, pendiente de revisión del equipo |
 | 8 | Revisión | Pendiente |
 | 9 | Evolución | Pendiente |
 
 ## Ejecución
-Ver `ops/guia-ejecucion.md` (se completa en la Actividad 8).
+Con JDK 17, ejecuta `mvnw.cmd clean test` y `mvnw.cmd package` en Windows (`./mvnw` en sistemas POSIX). Inicia la consola con `java -jar target/gestor-prestamos-libros-1.0.0.jar`.
+
+[Resultados de la Actividad 7](review/act-7-implementacion.md).
 
 ## Referencia
 Iroko, G. (2026). *Spec-Driven AI Engineering*. Primera edición.

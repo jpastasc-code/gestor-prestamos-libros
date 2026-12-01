@@ -10,7 +10,7 @@
 | Depende de | TASK-001 |
 | Resultado esperado | Clases del modelo según `technical-spec.md` sec. 4: `id` y `codigo` son `final` y sin *setter*; `Prestamo.estaActivo()` y `Prestamo.estaVencido(hoy)`; `DatosBiblioteca` con las listas `libros`, `ejemplares` y `prestamos`. |
 | Pruebas | TEST-010, TEST-050 a TEST-053 (`tests/test-plan.md`, sec. 8) |
-| Estado | Pendiente |
+| Estado | Implementada y verificada localmente. Revisión del equipo pendiente. |
 
 ## Archivos que puede crear o modificar
 
@@ -29,3 +29,7 @@ Cualquier otro archivo queda fuera de esta tarea (AGENT.md, regla 3).
 ## Fuera de esta tarea
 
 Validaciones de reglas de negocio (van en los servicios); lectura o escritura de archivos; métodos que nadie usa todavía
+
+## Resultado de implementación
+
+`mvnw.cmd -B -ntp clean test` terminó con código 0. Casos ejecutados: TEST-010, TEST-050, TEST-051, TEST-052, TEST-053. Regresión acumulada: 6 ejecuciones, 0 fallos, 0 errores, 0 omitidas. [Registro de Maven](../review/actividad-7/TASK-002.txt).

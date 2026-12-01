@@ -10,7 +10,7 @@
 | Depende de | TASK-008 |
 | Resultado esperado | El préstamo activo se cierra con fecha de devolución = `reloj.hoy()` y el ejemplar vuelve a *Disponible*. |
 | Pruebas | TEST-040 a TEST-043, TEST-072, TEST-077 (`tests/test-plan.md`, sec. 8) |
-| Estado | Pendiente |
+| Estado | Implementada y verificada localmente. Revisión del equipo pendiente. |
 
 ## Archivos que puede crear o modificar
 
@@ -27,3 +27,7 @@ Cualquier otro archivo queda fuera de esta tarea (AGENT.md, regla 3).
 ## Fuera de esta tarea
 
 Multas o cálculo de días de atraso (fuera de alcance)
+
+## Resultado de implementación
+
+`mvnw.cmd -B -ntp clean test` terminó con código 0. Casos ejecutados: TEST-040, TEST-041, TEST-042, TEST-043, TEST-072, TEST-077. Regresión acumulada: 73 ejecuciones, 0 fallos, 0 errores, 0 omitidas. [Registro de Maven](../review/actividad-7/TASK-009.txt).

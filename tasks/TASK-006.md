@@ -10,7 +10,7 @@
 | Depende de | TASK-005 |
 | Resultado esperado | Los cuatro métodos según `technical-spec.md` sec. 5, con guardado y deshacer como en TASK-005. |
 | Pruebas | TEST-011 a TEST-024, TEST-069, TEST-070 (`tests/test-plan.md`, sec. 8) |
-| Estado | Pendiente |
+| Estado | Implementada y verificada localmente. Revisión del equipo pendiente. |
 
 ## Archivos que puede crear o modificar
 
@@ -29,3 +29,7 @@ Cualquier otro archivo queda fuera de esta tarea (AGENT.md, regla 3).
 ## Fuera de esta tarea
 
 Préstamos; listado y búsqueda de libros
+
+## Resultado de implementación
+
+`mvnw.cmd -B -ntp clean test` terminó con código 0. Casos ejecutados: TEST-011, TEST-012, TEST-013, TEST-014, TEST-015, TEST-016, TEST-017, TEST-018, TEST-019, TEST-020, TEST-021, TEST-022, TEST-023, TEST-024, TEST-069, TEST-070. Regresión acumulada: 50 ejecuciones, 0 fallos, 0 errores, 0 omitidas. [Registro de Maven](../review/actividad-7/TASK-006.txt).
